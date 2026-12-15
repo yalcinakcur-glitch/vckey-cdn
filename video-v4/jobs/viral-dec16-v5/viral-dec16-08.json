@@ -1,0 +1,360 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-08",
+  "outputFile": "viral-dec16-08.mp4",
+  "title": "Why GTA 6 Planes 'DON'T EXPLODE' + Xbox Chapter 2 Suspension Warning! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 35.7,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer debunking GTA 6's viral non-exploding plane crash clips and warning Xbox players how to avoid the Chapter 2 achievement auto-share suspension.",
+    "fullScript": "Viral GTA 6 clips claiming planes never explode are hiding one sneaky accessibility setting. Watch our sixteen-K three-D map on ViceCityKey dot com lock onto Kelly County Airfield. Turn Reduced Vehicle Damage off inside accessibility settings for full fiery fireballs — and on Xbox, disable auto-sharing before unlocking Chapter Two's story achievement. Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Check that toggle first?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "Chapter Two's": "Chapter 2's"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 168.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=5xU8nondGCw (1080p viral jet dive 10.5..18.5s cropped left:0.18 top:0.14)",
+    "secondaryVideo": "https://www.youtube.com/watch?v=jWAhV-3Pn20 (1440p60 exact settings row Reduced Vehicle Damage: Off @ 31.5..39.5s cropped left:0.02..0.49)",
+    "tertiaryVideo": "https://www.youtube.com/watch?v=gF1KCd7F98o (1080p60 full-damage highway crash @ 7.5..15.5s)",
+    "coordAudit": "100% VIRGIN topic. Kelly County Airfield (1936.1, 2802.8) verified in leonida-world-pois-v2.json (public-transport-012)."
+  },
+  "coverMeta": {
+    "accentColor": "#EF4444",
+    "headlineLine1": "WHY PLANES DON'T EXPLODE",
+    "headlineLine2": "+ XBOX CHAPTER 2 WARNING!",
+    "pillText": "HIDDEN SETTING + AUTO-SHARE FIX",
+    "heroSceneId": "beat-00-plane-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-airfield-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "kelly-county-airfield-planes",
+      "slug": "gta-6-kelly-county-airfield-crash-setting",
+      "label": "KELLY COUNTY AIRFIELD",
+      "region": "KELLY COUNTY",
+      "u": 1936.1,
+      "v": 2802.8,
+      "tileZ5": "15/10",
+      "badge": "CRASH SETTING + XBOX FIX"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-plane-hook",
+      "mode": "gameplay",
+      "anchorText": "Viral GTA 6 clips claiming planes never explode are hiding one sneaky accessibility setting.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#EF4444",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=5xU8nondGCw",
+      "clipStartSec": 10.5,
+      "clipEndSec": 18.8,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.14,
+        "bottom": 0.84,
+        "left": 0.18,
+        "right": 0.9,
+        "zoom": 1.02,
+        "focusX": 0.54,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.58,
+        "cy": 0.46,
+        "endCx": 0.56,
+        "endCy": 0.48,
+        "r": 0.22,
+        "rx": 0.22,
+        "ry": 0.22,
+        "label": "NO-EXPLODE CLIP TRICK",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "2 URGENT FIXES",
+        "lines": [
+          "1. DAMAGE TOGGLE: OFF",
+          "2. FULL JET CRASHES",
+          "3. XBOX CH.2 FEED OFF!"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 6.408
+    },
+    {
+      "id": "beat-01-airfield-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com lock onto Kelly County Airfield.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1936.1&y=2802.8&z=16.7&pitch=60.0&bearing=-18.0&flyFrom=1965.0%2C2855.0%2C13.95%2C18.0%2C-38.0&dur=1.08&orbit=10.0",
+      "activePinId": "kelly-county-airfield-planes",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          1950.0,
+          2853.0
+        ],
+        [
+          1960.0,
+          2841.0
+        ],
+        [
+          1942.0,
+          2834.0
+        ],
+        [
+          1922.0,
+          2826.0
+        ],
+        [
+          1917.0,
+          2806.0
+        ],
+        [
+          1936.1,
+          2802.8
+        ]
+      ],
+      "routeColor": "#FACC15",
+      "mapLabelPill": "16K 3D MAP • KELLY AIRFIELD",
+      "startSec": 6.408,
+      "endSec": 12.816
+    },
+    {
+      "id": "beat-02-damage-toggle",
+      "mode": "gameplay",
+      "anchorText": "Turn Reduced Vehicle Damage off inside accessibility settings for full fiery fireballs —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=jWAhV-3Pn20",
+      "clipStartSec": 32.0,
+      "clipEndSec": 39.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.14,
+        "bottom": 0.92,
+        "left": 0.02,
+        "right": 0.49,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.56
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.78,
+        "endCx": 0.5,
+        "endCy": 0.78,
+        "r": 0.24,
+        "rx": 0.4,
+        "ry": 0.1,
+        "label": "REDUCED VEHICLE DAMAGE",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "startSec": 12.816,
+      "endSec": 18.766
+    },
+    {
+      "id": "beat-03-xbox-warning",
+      "mode": "gameplay",
+      "anchorText": "and on Xbox, disable auto-sharing before unlocking Chapter Two's story achievement.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#EF4444",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=gF1KCd7F98o",
+      "clipStartSec": 7.5,
+      "clipEndSec": 16.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.06,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "XBOX • ACTIVITY FEED",
+        "pinTitle": "CHAPTER 2 WARNING",
+        "regionLabel": "UNCHECK AUTO-SHARE",
+        "coordsLabel": "SETTINGS > PREFS",
+        "statusBadge": "AVOID AUTO-SUSPENSION",
+        "accentColor": "#EF4444",
+        "delaySec": 0.55
+      },
+      "startSec": 18.766,
+      "endSec": 23.801
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Check that toggle first?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1936.1&y=2802.8&z=15.3&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "FULL CRASH + XBOX FIXES",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 23.801,
+      "endSec": 35.7
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-plane-hook",
+      "line1": "WHY GTA 6 PLANES",
+      "line2": "SEEMED NOT TO EXPLODE!",
+      "tone": "hook",
+      "pillText": "VIRAL CRASH MYTH BUSTED",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 6.408
+    },
+    {
+      "sceneId": "beat-01-airfield-map3d",
+      "line1": "KELLY COUNTY AIRFIELD",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 1936, 2803",
+      "pillTone": "clue",
+      "startSec": 6.408,
+      "endSec": 12.816
+    },
+    {
+      "sceneId": "beat-02-damage-toggle",
+      "line1": "TURN THIS SETTING OFF!",
+      "line2": "REDUCED VEHICLE DAMAGE",
+      "tone": "clue",
+      "pillText": "RESTORES FULL EXPLOSIONS",
+      "pillTone": "clue",
+      "startSec": 12.816,
+      "endSec": 18.766
+    },
+    {
+      "sceneId": "beat-03-xbox-warning",
+      "line1": "XBOX CHAPTER 2 ALERT",
+      "line2": "TURN OFF AUTO-SHARE!",
+      "tone": "warning",
+      "pillText": "PREFERENCES > ACTIVITY FEED",
+      "pillTone": "warning",
+      "startSec": 18.766,
+      "endSec": 23.801
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 23.801,
+      "endSec": 35.7
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-plane-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-plane-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-airfield-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-02-damage-toggle",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "Why GTA 6 Planes 'DON'T EXPLODE' + Xbox Chapter 2 Suspension Warning! #gta6 #gtavi #shorts",
+    "youtubeDescription": "Think GTA 6 plane crash physics are broken? Those viral clips have the hidden 'Reduced Vehicle Damage' accessibility toggle turned ON! Turning it OFF restores full fiery crashes. PLUS: if you're on Xbox, disable 'Share achievements automatically' under Settings > Preferences > Activity Feed to stay safe from the Chapter 2 achievement auto-share issue.\n\nFind Kelly County Airfield planes & every vehicle pin FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nDid you check your Reduced Vehicle Damage setting yet?\n\n#GTA6 #GTAVI #GTA6Physics #Xbox #GTA6Tips #KellyAirfield #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Find Kelly County Airfield planes & track 100% of GTA 6 pins FREE on our Live 16K 3D Map: https://vicecitykey.com/en — Turning Reduced Vehicle Damage OFF fixes crash explosions! :)",
+    "tiktokCaption": "GTA 6 plane crashes aren't broken — players turned ON 'Reduced Vehicle Damage' in Settings! Plus turn off Xbox achievement auto-sharing before Chapter 2! Find airfields on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta6tips #vicecitykey",
+    "instagramCaption": "Viral clips claiming GTA 6 planes don't explode left ON the hidden 'Reduced Vehicle Damage' accessibility option! Also turn off Xbox auto-achievement sharing before Chapter 2. Explore Kelly County Airfield & 100% map tracker at vicecitykey.com/en.\n\n#gta6 #gtavi #gta6physics #gta6tips #vicecitykey"
+  }
+}

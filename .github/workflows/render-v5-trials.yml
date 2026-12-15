@@ -1,0 +1,75 @@
+name: ViceCityKey Format v5.1 Cloud Render
+
+on:
+  push:
+    branches:
+      - render-queue
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vckey-render-v5-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render-v5-phase1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        job_id:
+          - viral-dec16-05
+          - viral-dec16-06
+          - viral-dec16-07
+          - viral-dec16-08
+
+    steps:
+      - name: Checkout isolated render-queue tree
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure FFmpeg is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -y
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version | head -n 2
+
+      - name: Install Python Whisper ASR (CPU wheel)
+        run: |
+          pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu \
+            torch \
+            transformers \
+            numpy
+
+      - name: Install video-v4 Remotion & Playwright Chromium with OS deps
+        working-directory: video-v4
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Execute Format v5.1 Live 3D Capture + Real-Time HD Gameplay + Remotion 60 FPS (${{ matrix.job_id }})
+        run: |
+          python3 -u scripts/cloud/gha_runner_v5.py --jobs-dir video-v4/jobs/viral-dec16-v5 --job-id ${{ matrix.job_id }}
+
+      - name: Upload Format v5.1 MP4, Covers & Lossless QC Stills (${{ matrix.job_id }})
+        uses: actions/upload-artifact@v4
+        with:
+          name: format-v5-${{ matrix.job_id }}
+          path: cloud-out/
+          if-no-files-found: error
+          retention-days: 7

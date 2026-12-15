@@ -1,0 +1,355 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-06",
+  "outputFile": "viral-dec16-06.mp4",
+  "title": "TINY ARTHUR MORGAN Riding a Chihuahua in GTA 6?! Secret RDR2 Easter Egg! #gta6 #rdr2 #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 39.54,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing Rockstar's hilarious tiny Arthur Morgan riding a Chihuahua RDR2 Easter egg in GTA 6.",
+    "fullScript": "Yes, that is literally tiny Arthur Morgan from Red Dead Two riding a Chihuahua in GTA 6. Watch our sixteen-K three-D map on ViceCityKey dot com drop right onto Frontier Adventure Golf. Walk onto the wooden saloon porch in Waning Sands and spot the Ride Em Chihuahua — even Lucia and Jason trigger secret cowboy dialogue here! Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Funniest RDR2 cameo ever?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "Red Dead Two": "RDR2"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 120.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=LQ9UcsbHvcQ (1440p60 closeup tiny Arthur revolver 71.8..78.4s + petting Ride Em Chihuahua 15.0..23.5s)",
+    "secondaryVideo": "https://www.youtube.com/watch?v=nyYe_tG0tVM (1440p60 cropped left:0.25 right:0.75 eliminating letterbox)",
+    "coordAudit": "100% VIRGIN topic. Frontier Adventure Golf (2600.2, 2500.1) verified in leonida-world-pois-v2.json (mini-golf-002)."
+  },
+  "coverMeta": {
+    "accentColor": "#FACC15",
+    "headlineLine1": "TINY ARTHUR MORGAN",
+    "headlineLine2": "RIDES A CHIHUAHUA!",
+    "pillText": "RDR2 CROSSOVER • FRONTIER GOLF",
+    "heroSceneId": "beat-00-arthur-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-golf-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "frontier-golf-chihuahua",
+      "slug": "gta-6-frontier-adventure-golf-arthur-chihuahua",
+      "label": "ARTHUR CHIHUAHUA PIN",
+      "region": "WANING SANDS",
+      "u": 2600.2,
+      "v": 2500.1,
+      "tileZ5": "20/12",
+      "badge": "RDR2 EASTER EGG"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-arthur-hook",
+      "mode": "gameplay",
+      "anchorText": "Yes, that is literally tiny Arthur Morgan from Red Dead Two riding a Chihuahua in GTA 6.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=LQ9UcsbHvcQ",
+      "clipStartSec": 69.56,
+      "clipEndSec": 78.4,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.06,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.1,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.52,
+        "cy": 0.48,
+        "endCx": 0.52,
+        "endCy": 0.48,
+        "r": 0.24,
+        "rx": 0.24,
+        "ry": 0.3,
+        "label": "TINY ARTHUR MORGAN",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "RDR2 CROSSOVER",
+        "lines": [
+          "1. FRONTIER GOLF PORCH",
+          "2. RIDE 'EM CHIHUAHUA",
+          "3. LUCIA COWBOY LINES"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 8.099
+    },
+    {
+      "id": "beat-01-golf-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com drop right onto Frontier Adventure Golf.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2600.2&y=2500.1&z=16.7&pitch=60.0&bearing=-20.0&flyFrom=2550.0%2C2440.0%2C13.95%2C18.0%2C-38.0&dur=1.08&orbit=10.0",
+      "activePinId": "frontier-golf-chihuahua",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2612.0,
+          2450.0
+        ],
+        [
+          2611.0,
+          2478.0
+        ],
+        [
+          2609.5,
+          2496.0
+        ],
+        [
+          2604.0,
+          2499.0
+        ],
+        [
+          2600.2,
+          2500.1
+        ]
+      ],
+      "routeColor": "#FACC15",
+      "mapLabelPill": "16K 3D MAP • ADVENTURE GOLF",
+      "startSec": 8.099,
+      "endSec": 15.245
+    },
+    {
+      "id": "beat-02-saloon-porch",
+      "mode": "gameplay",
+      "anchorText": "Walk onto the wooden saloon porch in Waning Sands and spot the Ride Em Chihuahua —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=nyYe_tG0tVM",
+      "clipStartSec": 33.5,
+      "clipEndSec": 43.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.9,
+        "left": 0.25,
+        "right": 0.75,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "RDR2 • EASTER EGG",
+        "pinTitle": "FRONTIER SALOON PORCH",
+        "regionLabel": "WANING SANDS MINI GOLF",
+        "coordsLabel": "GPS 2600, 2500",
+        "statusBadge": "PET + SCOLD INTERACTION",
+        "accentColor": "#FACC15",
+        "delaySec": 0.65
+      },
+      "startSec": 15.245,
+      "endSec": 22.867
+    },
+    {
+      "id": "beat-03-pet-chihuahua",
+      "mode": "gameplay",
+      "anchorText": "even Lucia and Jason trigger secret cowboy dialogue here!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=LQ9UcsbHvcQ",
+      "clipStartSec": 15.0,
+      "clipEndSec": 23.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.08,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.52,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.66,
+        "cy": 0.7,
+        "endCx": 0.66,
+        "endCy": 0.7,
+        "r": 0.16,
+        "rx": 0.16,
+        "ry": 0.16,
+        "label": "PET THE CHIHUAHUA",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 22.867,
+      "endSec": 27.154
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Funniest RDR2 cameo ever?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2600.2&y=2500.1&z=15.3&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "RIDE 'EM CHIHUAHUA FOUND",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 27.154,
+      "endSec": 39.54
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-arthur-hook",
+      "line1": "TINY ARTHUR MORGAN",
+      "line2": "RIDES A CHIHUAHUA!",
+      "tone": "hook",
+      "pillText": "REAL RDR2 EASTER EGG",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 8.099
+    },
+    {
+      "sceneId": "beat-01-golf-map3d",
+      "line1": "FRONTIER ADVENTURE GOLF",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2600, 2500",
+      "pillTone": "clue",
+      "startSec": 8.099,
+      "endSec": 15.245
+    },
+    {
+      "sceneId": "beat-02-saloon-porch",
+      "line1": "SALOON WOODEN PORCH",
+      "line2": "RIDE 'EM CHIHUAHUA!",
+      "tone": "clue",
+      "pillText": "WANING SANDS GOLF",
+      "pillTone": "clue",
+      "startSec": 15.245,
+      "endSec": 22.867
+    },
+    {
+      "sceneId": "beat-03-pet-chihuahua",
+      "line1": "PET & STUDY INTERACTION",
+      "line2": "SECRET COWBOY DIALOGUE!",
+      "tone": "reward",
+      "pillText": "TRY AS JASON OR LUCIA",
+      "pillTone": "reward",
+      "startSec": 22.867,
+      "endSec": 27.154
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 27.154,
+      "endSec": 39.54
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-arthur-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-arthur-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-golf-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-pet-chihuahua",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "TINY ARTHUR MORGAN Riding a Chihuahua in GTA 6?! Secret RDR2 Easter Egg! #gta6 #rdr2 #shorts",
+    "youtubeDescription": "Rockstar tucked an unforgettable Red Dead Redemption 2 callback onto the saloon porch at Frontier Adventure Golf: a miniature Arthur Morgan cowboy riding a tiny Chihuahua named 'Ride 'Em Chihuahua' — and walking up triggers secret reactions from Jason and Lucia!\n\nPin Frontier Adventure Golf & every RDR2 Easter egg FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nRate this Red Dead crossover from 1 to 10!\n\n#GTA6 #GTAVI #RDR2 #ArthurMorgan #GTA6EasterEggs #FrontierGolf #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin Frontier Adventure Golf ('Ride Em Chihuahua') & every RDR2 Easter egg FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Best crossover in GTA 6? :)",
+    "tiktokCaption": "Rockstar hid a TINY ARTHUR MORGAN riding a Chihuahua on Frontier Adventure Golf's saloon porch in GTA 6! Pin every RDR2 Easter egg on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #rdr2 #arthurmorgan #vicecitykey",
+    "instagramCaption": "Look onto the wooden saloon porch at Frontier Adventure Golf in GTA 6 — Rockstar hid a miniature Red Dead Redemption 2 Arthur Morgan riding a Chihuahua ('Ride Em Chihuahua')! Pin it on our 16K 3D Map at vicecitykey.com/en.\n\n#gta6 #gtavi #rdr2 #arthurmorgan #gta6eastereggs #vicecitykey"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-05",
+  "outputFile": "viral-dec16-05.mp4",
+  "title": "GTA 6's Biggest Mystery SOLVED! $67,200 Secret Room + Unique Tallaloko Knife! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 35.5,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing how players solved GTA 6's Lake Tallaloko secret room for $67,200 and the unique Tallaloko Knife.",
+    "fullScript": "Mystery hunters just solved GTA 6's biggest secret cipher for sixty-seven thousand two hundred dollars. Watch our sixteen-K three-D map on ViceCityKey dot com zoom up Lake Tallaloko's cabin road. Decode the Four Horses statue symbols after Chapter Two to open Evergreen Cabin's candlelit chamber — and claim the engraved Unique Tallaloko Knife inside! Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Best hidden weapon yet?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "sixty-seven thousand two hundred dollars": "$67,200"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 92.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=g84NAydN9Qs (1440p keypad 358..366s, ritual room 388..399s, ornate knife closeup 458..463s, cropped right:0.80 top:0.14)",
+    "coordAudit": "100% VIRGIN topic. Lake Tallaloko Secret Room (2332.6, 3047.6) verified in leonida-world-pois-v2.json & atlas/5."
+  },
+  "coverMeta": {
+    "accentColor": "#10B981",
+    "headlineLine1": "$67,200 SECRET ROOM",
+    "headlineLine2": "+ UNIQUE TALLALOKO KNIFE!",
+    "pillText": "MYSTERY SOLVED • LAKE TALLALOKO",
+    "heroSceneId": "beat-00-keypad-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-tallaloko-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "tallaloko-secret-room",
+      "slug": "gta-6-tallaloko-secret-room-67200-knife",
+      "label": "TALLALOKO SECRET ROOM",
+      "region": "LAKE TALLALOKO",
+      "u": 2332.6,
+      "v": 3047.6,
+      "tileZ5": "18/8",
+      "badge": "$67,200 + UNIQUE KNIFE"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-keypad-hook",
+      "mode": "gameplay",
+      "anchorText": "Mystery hunters just solved GTA 6's biggest secret cipher for sixty-seven thousand two hundred dollars.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#10B981",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=g84NAydN9Qs",
+      "clipStartSec": 357.5,
+      "clipEndSec": 366.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.14,
+        "bottom": 0.88,
+        "left": 0.1,
+        "right": 0.8,
+        "zoom": 1.14,
+        "focusX": 0.48,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.62,
+        "cy": 0.34,
+        "endCx": 0.62,
+        "endCy": 0.34,
+        "r": 0.18,
+        "rx": 0.16,
+        "ry": 0.22,
+        "label": "SECRET KEYPAD DOOR",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "CIPHER LOOT ROOM",
+        "lines": [
+          "1. READ SECRET EMAIL",
+          "2. DECODE 4 STATUES",
+          "3. $67,200 + KNIFE!"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 6.656
+    },
+    {
+      "id": "beat-01-tallaloko-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com zoom up Lake Tallaloko's cabin road.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2332.6&y=3047.6&z=16.7&pitch=60.0&bearing=-22.0&flyFrom=2285.0%2C2995.0%2C13.95%2C18.0%2C-40.0&dur=1.08&orbit=10.0",
+      "activePinId": "tallaloko-secret-room",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2304.0,
+          3008.0
+        ],
+        [
+          2310.0,
+          3024.0
+        ],
+        [
+          2306.0,
+          3040.0
+        ],
+        [
+          2309.0,
+          3048.0
+        ],
+        [
+          2323.0,
+          3047.0
+        ],
+        [
+          2332.6,
+          3047.6
+        ]
+      ],
+      "routeColor": "#10B981",
+      "mapLabelPill": "16K 3D MAP • LAKE TALLALOKO",
+      "startSec": 6.656,
+      "endSec": 13.312
+    },
+    {
+      "id": "beat-02-ritual-room",
+      "mode": "gameplay",
+      "anchorText": "Decode the Four Horses statue symbols after Chapter Two to open Evergreen Cabin's candlelit chamber —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=g84NAydN9Qs",
+      "clipStartSec": 388.0,
+      "clipEndSec": 399.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.14,
+        "bottom": 0.88,
+        "left": 0.1,
+        "right": 0.8,
+        "zoom": 1.14,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "phoneCard": {
+        "appTitle": "SECRET • TALLALOKO",
+        "pinTitle": "EVERGREEN CABIN VAULT",
+        "regionLabel": "AFTER CHAPTER 2 UNLOCK",
+        "coordsLabel": "GPS 2333, 3048",
+        "statusBadge": "67,200 LOOT + KNIFE",
+        "accentColor": "#10B981",
+        "delaySec": 0.65
+      },
+      "startSec": 13.312,
+      "endSec": 20.412
+    },
+    {
+      "id": "beat-03-knife-loot",
+      "mode": "gameplay",
+      "anchorText": "and claim the engraved Unique Tallaloko Knife inside!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=g84NAydN9Qs",
+      "clipStartSec": 457.0,
+      "clipEndSec": 463.2,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.14,
+        "bottom": 0.9,
+        "left": 0.1,
+        "right": 0.8,
+        "zoom": 1.1,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.66,
+        "cy": 0.48,
+        "endCx": 0.66,
+        "endCy": 0.48,
+        "r": 0.22,
+        "rx": 0.26,
+        "ry": 0.18,
+        "label": "TALLALOKO KNIFE",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 20.412,
+      "endSec": 23.962
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Best hidden weapon yet?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2332.6&y=3047.6&z=15.3&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "$67,200 + TALLALOKO KNIFE",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 23.962,
+      "endSec": 35.5
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-keypad-hook",
+      "line1": "GTA 6'S BIGGEST MYSTERY",
+      "line2": "SOLVED FOR $67,200!",
+      "tone": "reward",
+      "pillText": "+ UNIQUE TALLALOKO KNIFE",
+      "pillTone": "reward",
+      "startSec": 0.0,
+      "endSec": 6.656
+    },
+    {
+      "sceneId": "beat-01-tallaloko-map3d",
+      "line1": "LAKE TALLALOKO CABIN",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2333, 3048",
+      "pillTone": "clue",
+      "startSec": 6.656,
+      "endSec": 13.312
+    },
+    {
+      "sceneId": "beat-02-ritual-room",
+      "line1": "DECODE 4 STATUE CLUES",
+      "line2": "UNLOCK SECRET CHAMBER!",
+      "tone": "clue",
+      "pillText": "POST-CHAPTER 2 VAULT",
+      "pillTone": "clue",
+      "startSec": 13.312,
+      "endSec": 20.412
+    },
+    {
+      "sceneId": "beat-03-knife-loot",
+      "line1": "TALLALOKO KNIFE CLAIMED",
+      "line2": "PLUS $67,200 IN JEWELRY!",
+      "tone": "reward",
+      "pillText": "UNIQUE MELEE UNLOCK",
+      "pillTone": "reward",
+      "startSec": 20.412,
+      "endSec": 23.962
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 23.962,
+      "endSec": 35.5
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-keypad-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-keypad-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-tallaloko-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-knife-loot",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "GTA 6's Biggest Mystery SOLVED! $67,200 Secret Room + Unique Tallaloko Knife! #gta6 #gtavi #shorts",
+    "youtubeDescription": "Hunters finally cracked GTA 6's 'Leonidan Supremacy' Four Horses cipher — unlocking the hidden Evergreen Cabin keypad room at Lake Tallaloko packed with $67,200 in loot plus the ornate Unique Tallaloko Knife!\n\nPin Lake Tallaloko Secret Room, Four Horses Monument, and track 100% completion FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nDid you crack the Four Horses statue symbols yourself?\n\n#GTA6 #GTAVI #TallalokoKnife #GTA6Mystery #GTA6Money #GTA6EasterEggs #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin Lake Tallaloko Secret Room ($67,200 + Unique Knife) FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Hardest puzzle in GTA 6? :)",
+    "tiktokCaption": "GTA 6's Mount-Chiliad-level mystery is SOLVED! Unlock the Lake Tallaloko secret room for $67,200 + the unique Tallaloko Knife! Pin it on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta6mystery #gta6secrets #vicecitykey",
+    "instagramCaption": "Hunters cracked GTA 6's Four Horses statue cipher! Punch the secret keypad inside Evergreen Cabin at Lake Tallaloko to unlock $67,200 + the unique engraved Tallaloko Knife. Exact location live on our 16K 3D Map at vicecitykey.com/en!\n\n#gta6 #gtavi #gta6secrets #gta6eastereggs #vicecitykey"
+  }
+}

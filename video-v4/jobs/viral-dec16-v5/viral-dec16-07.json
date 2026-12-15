@@ -1,0 +1,351 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-07",
+  "outputFile": "viral-dec16-07.mp4",
+  "title": "SCAN THIS TOILET QR CODE?! GTA 6's #NoFlushers Secret Lab 8554013 + FREE Bugatti Thrax! #gta6 #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 34.9,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing GTA 6's hidden NoFlushers restroom QR code conspiracy leading to secret lab 8554013 and a free Bugatti Thrax.",
+    "fullScript": "Scan this shady restroom QR poster in GTA 6 and reply TRUTH to expose a hidden lab. Watch our sixteen-K three-D map on ViceCityKey dot com fly right to the secret lab alley. That kicks off the wild NoFlushers cloning conspiracy and unlocks Secret Lab code eight-five-five-four-zero-one-three — even scoring you Andrew Node's free Bugatti Thrax! Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Free hypercar worth it?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "eight-five-five-four-zero-one-three": "8554013"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 144.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=qHYlglGXOWc (1080p QR poster 1.5..7s + WAiNK TRUTH screen 28..37s cropped top:0.17 strips captions cleanly)",
+    "secondaryVideo": "https://www.youtube.com/watch?v=KdG_CrR1sLA (1440p60 Andrew Node's free Bugatti Thrax mansion drive 190..202s, zero logos)",
+    "coordAudit": "100% VIRGIN topic. NoFlushers Lab HQ 8554013 (2869.1, 1961.9) verified in leonida-world-pois-v2.json (waink-curiosity-059)."
+  },
+  "coverMeta": {
+    "accentColor": "#FF2E7E",
+    "headlineLine1": "#NOFLUSHERS QR SECRET",
+    "headlineLine2": "LAB 8554013 + FREE THRAX!",
+    "pillText": "REPLY 'TRUTH' • FREE BUGATTI",
+    "heroSceneId": "beat-00-qr-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-labhq-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "noflushers-lab-8554013",
+      "slug": "gta-6-noflushers-qr-secret-lab-8554013-thrax",
+      "label": "#NOFLUSHERS LAB HQ",
+      "region": "OCEAN BEACH",
+      "u": 2869.1,
+      "v": 1961.9,
+      "tileZ5": "22/16",
+      "badge": "CODE 8554013 • FREE THRAX"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-qr-hook",
+      "mode": "gameplay",
+      "anchorText": "Scan this shady restroom QR poster in GTA 6 and reply TRUTH to expose a hidden lab.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=qHYlglGXOWc",
+      "clipStartSec": 19.2,
+      "clipEndSec": 27.3,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.19,
+        "bottom": 0.9,
+        "left": 0.24,
+        "right": 0.88,
+        "zoom": 1.05,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.58,
+        "cy": 0.56,
+        "endCx": 0.64,
+        "endCy": 0.62,
+        "r": 0.16,
+        "rx": 0.18,
+        "ry": 0.18,
+        "label": "SCAN #NOFLUSHERS QR",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "CONSPIRACY CODES",
+        "lines": [
+          "1. SCAN QR -> TRUTH",
+          "2. LAB CODE: 8554013",
+          "3. FREE BUGATTI THRAX"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 7.235
+    },
+    {
+      "id": "beat-01-labhq-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com fly right to the secret lab alley.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FF2E7E",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2869.1&y=1961.9&z=16.7&pitch=60.0&bearing=-18.0&flyFrom=2825.0%2C2025.0%2C13.95%2C18.0%2C-36.0&dur=1.08&orbit=10.0",
+      "activePinId": "noflushers-lab-8554013",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2865.0,
+          2016.0
+        ],
+        [
+          2865.0,
+          1982.0
+        ],
+        [
+          2865.0,
+          1965.0
+        ],
+        [
+          2869.1,
+          1961.9
+        ]
+      ],
+      "routeColor": "#FF2E7E",
+      "mapLabelPill": "16K 3D MAP • LAB 8554013",
+      "startSec": 7.235,
+      "endSec": 14.045
+    },
+    {
+      "id": "beat-02-truth-phone",
+      "mode": "gameplay",
+      "anchorText": "That kicks off the wild NoFlushers cloning conspiracy and unlocks Secret Lab code eight-five-five-four-zero-one-three —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=qHYlglGXOWc",
+      "clipStartSec": 27.5,
+      "clipEndSec": 38.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.18,
+        "bottom": 0.9,
+        "left": 0.4,
+        "right": 0.96,
+        "zoom": 1.0,
+        "focusX": 0.6,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "WAiNK • TEXT REPLY",
+        "pinTitle": "REPLY: TRUTH",
+        "regionLabel": "NODE HQ PIN 8554013",
+        "coordsLabel": "GPS 2869, 1962",
+        "statusBadge": "FRANK'S WAFFLES CHAIN",
+        "accentColor": "#FF2E7E",
+        "delaySec": 0.65
+      },
+      "startSec": 14.045,
+      "endSec": 20.429
+    },
+    {
+      "id": "beat-03-free-thrax",
+      "mode": "gameplay",
+      "anchorText": "even scoring you Andrew Node's free Bugatti Thrax!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=KdG_CrR1sLA",
+      "clipStartSec": 191.5,
+      "clipEndSec": 200.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.06,
+        "bottom": 0.86,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.52,
+        "cy": 0.72,
+        "endCx": 0.52,
+        "endCy": 0.72,
+        "r": 0.22,
+        "rx": 0.24,
+        "ry": 0.18,
+        "label": "FREE BUGATTI THRAX",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 20.429,
+      "endSec": 23.834
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Free hypercar worth it?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2869.1&y=1961.9&z=15.3&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "LAB 8554013 + FREE THRAX",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 23.834,
+      "endSec": 34.9
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-qr-hook",
+      "line1": "SCAN #NOFLUSHERS QR",
+      "line2": "SECRET CONSPIRACY CODE!",
+      "tone": "hook",
+      "pillText": "REPLY 'TRUTH' IN PHONE",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 7.235
+    },
+    {
+      "sceneId": "beat-01-labhq-map3d",
+      "line1": "SECRET LAB HEADQUARTERS",
+      "line2": "16K 3D MAP • PIN 8554013",
+      "tone": "clue",
+      "pillText": "GPS 2869, 1962",
+      "pillTone": "clue",
+      "startSec": 7.235,
+      "endSec": 14.045
+    },
+    {
+      "sceneId": "beat-02-truth-phone",
+      "line1": "CLONING QUEST UNLOCKED",
+      "line2": "ENTER CODE: 8554013!",
+      "tone": "clue",
+      "pillText": "ANDREW NODE HQ",
+      "pillTone": "clue",
+      "startSec": 14.045,
+      "endSec": 20.429
+    },
+    {
+      "sceneId": "beat-03-free-thrax",
+      "line1": "REWARD CLAIMED FREE!",
+      "line2": "ANDREW NODE'S BUGATTI THRAX",
+      "tone": "reward",
+      "pillText": "ZERO TRACKER SUPERCAR",
+      "pillTone": "reward",
+      "startSec": 20.429,
+      "endSec": 23.834
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 23.834,
+      "endSec": 34.9
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-qr-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-qr-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-labhq-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-free-thrax",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "SCAN THIS TOILET QR CODE?! GTA 6's #NoFlushers Secret Lab 8554013 + FREE Bugatti Thrax! #gta6 #shorts",
+    "youtubeDescription": "Find the sketchy #NoFlushers 'STOP DON'T FLUSH' poster inside GTA 6's restroom, scan the QR code with WAiNK, and text 'TRUTH' to uncover billionaire Andrew Node's DNA cloning conspiracy — unlocking Secret Lab code 8554013 and a FREE tracker-free Bugatti Thrax (Truffade Thrax)!\n\nPin the QR codes, Frank's Waffles, and Secret Lab 8554013 FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nDid you claim Andrew Node's free Bugatti Thrax yet?\n\n#GTA6 #GTAVI #NoFlushers #BugattiThrax #GTA6Secrets #GTA6EasterEggs #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin the #NoFlushers QR code, Lab HQ (PIN 8554013) & every free car spawn FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Did you unlock Andrew Node's Thrax? :)",
+    "tiktokCaption": "Scan this GTA 6 toilet QR poster with WAiNK & reply 'TRUTH' to unlock #NoFlushers Secret Lab 8554013 and a FREE Bugatti Thrax! All pins on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #noflushers #bugatti #vicecitykey",
+    "instagramCaption": "Never ignore GTA 6's weird restroom QR posters! Scan #NoFlushers with WAiNK, reply 'TRUTH', unlock Secret Lab 8554013, and grab Andrew Node's tracker-free Bugatti Thrax! Every pin live at vicecitykey.com/en.\n\n#gta6 #gtavi #noflushers #gta6secrets #gta6cars #vicecitykey"
+  }
+}
