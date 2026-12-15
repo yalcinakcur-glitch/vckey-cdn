@@ -1,0 +1,354 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-02",
+  "outputFile": "viral-dec16-02.mp4",
+  "title": "GTA 6's Secret CROAKED Death Screen! Turn Into a Playable Frog! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 35.62,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing GTA 6's playable frog transformation and secret CROAKED death screen.",
+    "fullScript": "Rockstar hid a secret GTA 6 death screen 99 percent of players will never trigger. Watch our sixteen-K three-D map on ViceCityKey dot com dive into Kirk's Pelican Valley swamp. During Kirk's swamp mission, spores turn Jason into a tiny playable frog — and letting an alligator catch you replaces Wasted with Croaked! Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Frog mission best secret?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 28.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=yy4SL8JN28c (1440p60 playable frog transformation & swamp dock gameplay)",
+    "secondaryVideo": "https://www.youtube.com/watch?v=jA2Fq3RORbE (1440p60 Kirk Pelican swamp shack)",
+    "coordAudit": "100% VIRGIN topic. Kirk Pelican Valley Swamp (2095.8, 1027.2) + island trail verified on atlas/5."
+  },
+  "coverMeta": {
+    "accentColor": "#10B981",
+    "headlineLine1": "SECRET CROAKED",
+    "headlineLine2": "FROG DEATH SCREEN!",
+    "pillText": "KIRK'S SWAMP • REAL QUEST",
+    "heroSceneId": "beat-00-frog-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-swamp-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "kirk-swamp-frog-secret",
+      "slug": "gta-6-kirk-swamp-playable-frog-croaked",
+      "label": "KIRK'S SWAMP SPORES",
+      "region": "PELICAN VALLEY",
+      "u": 2095.8,
+      "v": 1027.2,
+      "tileZ5": "16/23",
+      "badge": "PLAYABLE FROG • CROAKED"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-frog-hook",
+      "mode": "gameplay",
+      "anchorText": "Rockstar hid a secret GTA 6 death screen 99 percent of players will never trigger.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=yy4SL8JN28c",
+      "clipStartSec": 34.0,
+      "clipEndSec": 43.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.7,
+        "cy": 0.55,
+        "endCx": 0.7,
+        "endCy": 0.55,
+        "r": 0.22,
+        "rx": 0.22,
+        "ry": 0.28,
+        "label": "HALLUCINOGENIC FROG",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "SWAMP QUEST SECRETS",
+        "lines": [
+          "1. MEET KIRK AT NIGHT",
+          "2. BECOME PLAYABLE FROG",
+          "3. GATOR = 'CROAKED'!"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 6.763
+    },
+    {
+      "id": "beat-01-swamp-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com dive into Kirk's Pelican Valley swamp.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2095.8&y=1027.2&z=16.7&pitch=59.0&bearing=-18.0&flyFrom=2035.0%2C1075.0%2C13.95%2C18.0%2C-36.0&dur=1.08&orbit=10.0",
+      "activePinId": "kirk-swamp-frog-secret",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2036.0,
+          1018.0
+        ],
+        [
+          2062.0,
+          1021.0
+        ],
+        [
+          2078.0,
+          1034.0
+        ],
+        [
+          2089.0,
+          1031.0
+        ],
+        [
+          2095.8,
+          1027.2
+        ]
+      ],
+      "routeColor": "#10B981",
+      "mapLabelPill": "16K 3D MAP • KIRK'S SWAMP",
+      "startSec": 6.763,
+      "endSec": 13.526
+    },
+    {
+      "id": "beat-02-playable-frog",
+      "mode": "gameplay",
+      "anchorText": "During Kirk's swamp mission, spores turn Jason into a tiny playable frog —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=yy4SL8JN28c",
+      "clipStartSec": 80.5,
+      "clipEndSec": 89.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.84,
+        "left": 0.16,
+        "right": 0.86,
+        "zoom": 1.16,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "STRANGERS • GRASSRIVERS",
+        "pinTitle": "PLAYABLE FROG MODE",
+        "regionLabel": "PELICAN VALLEY NIGHT QUEST",
+        "coordsLabel": "GPS 2096, 1027",
+        "statusBadge": "DODGE ALLIGATORS",
+        "accentColor": "#10B981",
+        "delaySec": 0.65
+      },
+      "startSec": 13.526,
+      "endSec": 19.388
+    },
+    {
+      "id": "beat-03-croaked-payoff",
+      "mode": "gameplay",
+      "anchorText": "and letting an alligator catch you replaces Wasted with Croaked!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=jA2Fq3RORbE",
+      "clipStartSec": 39.5,
+      "clipEndSec": 48.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.06,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.52,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.72,
+        "cy": 0.44,
+        "endCx": 0.7,
+        "endCy": 0.46,
+        "r": 0.18,
+        "rx": 0.18,
+        "ry": 0.18,
+        "label": "SWAMP SPORE SHACK",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 19.388,
+      "endSec": 23.897
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Frog mission best secret?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2095.8&y=1027.2&z=15.3&pitch=58.0&bearing=16.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "SECRET 'CROAKED' SCREEN",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 23.897,
+      "endSec": 35.62
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-frog-hook",
+      "line1": "SECRET 'CROAKED' SCREEN",
+      "line2": "TURN INTO A FROG!",
+      "tone": "hook",
+      "pillText": "99% MISS THIS!",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 6.763
+    },
+    {
+      "sceneId": "beat-01-swamp-map3d",
+      "line1": "KIRK'S PELICAN SWAMP",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2096, 1027",
+      "pillTone": "clue",
+      "startSec": 6.763,
+      "endSec": 13.526
+    },
+    {
+      "sceneId": "beat-02-playable-frog",
+      "line1": "FULL PLAYABLE FROG",
+      "line2": "EAT FLIES • DODGE GATORS",
+      "tone": "clue",
+      "pillText": "SWAMP SPORE TRIP",
+      "pillTone": "clue",
+      "startSec": 13.526,
+      "endSec": 19.388
+    },
+    {
+      "sceneId": "beat-03-croaked-payoff",
+      "line1": "NO WASTED SCREEN!",
+      "line2": "SAYS 'CROAKED' INSTEAD!",
+      "tone": "reward",
+      "pillText": "REAL ROCKSTAR DETAIL",
+      "pillTone": "reward",
+      "startSec": 19.388,
+      "endSec": 23.897
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 23.897,
+      "endSec": 35.62
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-frog-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-frog-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-swamp-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-croaked-payoff",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "GTA 6's Secret CROAKED Death Screen! Turn Into a Playable Frog! #gta6 #gtavi #shorts",
+    "youtubeDescription": "Rockstar hid a bizarre swamp mission in GTA 6 where hallucinogenic spores literally turn Jason into a playable frog — and if a swamp gator catches you, WASTED changes to 'CROAKED'!\n\nFind Kirk's Swamp mission, Lickable Frogs, and every secret Easter egg FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nDid you survive the alligator ambush as a frog?\n\n#GTA6 #GTAVI #GTA6Secrets #Croaked #GTA6EasterEggs #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin Kirk's Pelican Valley swamp encounter & every GTA 6 secret pin FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Did you trigger CROAKED yet? :)",
+    "tiktokCaption": "Rockstar turns Jason into a PLAYABLE FROG in GTA 6's secret swamp mission — get eaten by a gator and WASTED becomes 'CROAKED'! Pin it on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta6secrets #vicecitykey",
+    "instagramCaption": "Most GTA 6 players completely missed this: Kirk's swamp spores turn Jason into a playable frog, and an alligator attack triggers a secret 'CROAKED' death screen! Find the exact swamp trail on our 16K 3D Map at vicecitykey.com/en.\n\n#gta6 #gtavi #gta6eastereggs #gta6secrets #vicecitykey"
+  }
+}

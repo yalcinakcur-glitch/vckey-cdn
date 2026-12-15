@@ -1,0 +1,356 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-04",
+  "outputFile": "viral-dec16-04.mp4",
+  "title": "CircoLoco Radio's CREEPY Hidden Voice in GTA 6! 'Drive Beyond the Marshes' #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 37.3,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer unpacking GTA 6's eerie CircoLoco Radio hidden voice mystery.",
+    "fullScript": "Players isolating CircoLoco Radio in GTA 6 just uncovered a disturbing hidden voice. Watch our sixteen-K three-D map on ViceCityKey dot com climb straight to Moreau Watchtower beyond the marshes. At one forty-eight inside Rhythm of the Night, whispers tell players to drive past the broken signs — leading into offshore lighthouses and midnight tower static. Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Solved or unsolved?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "CircoLoco": "CircoLoco",
+      "one forty-eight": "1:48"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 72.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=pTiCaDI0rnI (1080p60 night boat & lighthouse, cropped right:0.86 top:0.12)",
+    "secondaryVideo": "https://www.youtube.com/watch?v=IEAXc7q4OB0 (1080p60 clean cliff coastal car @ 56..65.5s, zero captions)",
+    "coordAudit": "100% VIRGIN topic. Moreau Watchtower (2013.1, 3174.1) — radio plays creepy audio at night verified in leonida-world-pois-v2.json."
+  },
+  "coverMeta": {
+    "accentColor": "#FF2E7E",
+    "headlineLine1": "CREEPY RADIO WHISPER",
+    "headlineLine2": "BEYOND THE MARSHES!",
+    "pillText": "CIRCOLOCO 1:48 • UNSOLVED",
+    "heroSceneId": "beat-00-radio-hook",
+    "heroOffsetSec": 1.2,
+    "mapSceneId": "beat-01-moreau-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "moreau-watchtower-radio",
+      "slug": "gta-6-moreau-watchtower-radio-mystery",
+      "label": "MOREAU WATCHTOWER",
+      "region": "MOREAU COUNTY",
+      "u": 2013.1,
+      "v": 3174.1,
+      "tileZ5": "15/7",
+      "badge": "CIRCOLOCO RADIO MYSTERY"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-radio-hook",
+      "mode": "gameplay",
+      "anchorText": "Players isolating CircoLoco Radio in GTA 6 just uncovered a disturbing hidden voice.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=IEAXc7q4OB0",
+      "clipStartSec": 56.5,
+      "clipEndSec": 65.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.78,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.15,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.72,
+        "endCx": 0.48,
+        "endCy": 0.72,
+        "r": 0.22,
+        "rx": 0.26,
+        "ry": 0.16,
+        "label": "CIRCOLOCO RADIO CAR",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "1:48 SONG RIDDLE",
+        "lines": [
+          "1. RHYTHM OF THE NIGHT",
+          "2. DRIVE BEYOND MARSHES",
+          "3. SIGNAL FADES AT DARK"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 5.986
+    },
+    {
+      "id": "beat-01-moreau-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com climb straight to Moreau Watchtower beyond the marshes.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FF2E7E",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2013.1&y=3174.1&z=16.7&pitch=60.0&bearing=-18.0&flyFrom=1965.0%2C3125.0%2C13.95%2C18.0%2C-36.0&dur=1.08&orbit=10.0",
+      "activePinId": "moreau-watchtower-radio",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          1974.0,
+          3148.0
+        ],
+        [
+          1969.0,
+          3161.0
+        ],
+        [
+          1983.0,
+          3172.0
+        ],
+        [
+          2002.0,
+          3176.0
+        ],
+        [
+          2013.1,
+          3174.1
+        ]
+      ],
+      "routeColor": "#FF2E7E",
+      "mapLabelPill": "16K 3D MAP • MOREAU TOWER",
+      "startSec": 5.986,
+      "endSec": 13.814
+    },
+    {
+      "id": "beat-02-boat-fog",
+      "mode": "gameplay",
+      "anchorText": "At one forty-eight inside Rhythm of the Night, whispers tell players to drive past the broken signs —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=pTiCaDI0rnI",
+      "clipStartSec": 182.0,
+      "clipEndSec": 192.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.12,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.14,
+        "focusX": 0.52,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "CIRCOLOCO RECORDS",
+        "pinTitle": "HIDDEN RADIO VOICE",
+        "regionLabel": "NIGHT MARSH BROADCAST",
+        "coordsLabel": "GPS 2013, 3174",
+        "statusBadge": "UNSOLVED RIDDLE CLUE",
+        "accentColor": "#FF2E7E",
+        "delaySec": 0.65
+      },
+      "startSec": 13.814,
+      "endSec": 22.103
+    },
+    {
+      "id": "beat-03-lighthouse-clue",
+      "mode": "gameplay",
+      "anchorText": "leading into offshore lighthouses and midnight tower static.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=pTiCaDI0rnI",
+      "clipStartSec": 400.0,
+      "clipEndSec": 409.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.12,
+        "bottom": 0.88,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.15,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.65,
+        "cy": 0.42,
+        "endCx": 0.65,
+        "endCy": 0.42,
+        "r": 0.16,
+        "rx": 0.16,
+        "ry": 0.2,
+        "label": "BURNING LIGHTHOUSE",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 22.103,
+      "endSec": 25.787
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Solved or unsolved?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2013.1&y=3174.1&z=15.3&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "CIRCOLOCO MYSTERY TRAIL",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 25.787,
+      "endSec": 37.3
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-radio-hook",
+      "line1": "CIRCOLOCO RADIO SECRET",
+      "line2": "CREEPY HIDDEN VOICE!",
+      "tone": "hook",
+      "pillText": "1:48 AUDIO EASTER EGG",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 5.986
+    },
+    {
+      "sceneId": "beat-01-moreau-map3d",
+      "line1": "MOREAU NIGHT WATCHTOWER",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2013, 3174",
+      "pillTone": "clue",
+      "startSec": 5.986,
+      "endSec": 13.814
+    },
+    {
+      "sceneId": "beat-02-boat-fog",
+      "line1": "DRIVE BEYOND MARSHES",
+      "line2": "PAST BROKEN SIGNS!",
+      "tone": "clue",
+      "pillText": "RADIO CLUE DECODED",
+      "pillTone": "clue",
+      "startSec": 13.814,
+      "endSec": 22.103
+    },
+    {
+      "sceneId": "beat-03-lighthouse-clue",
+      "line1": "LIGHTHOUSE BEACON",
+      "line2": "WHERE SIGNAL FADES!",
+      "tone": "warning",
+      "pillText": "BIGGEST UNSOLVED MYSTERY",
+      "pillTone": "warning",
+      "startSec": 22.103,
+      "endSec": 25.787
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 25.787,
+      "endSec": 37.3
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-radio-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-radio-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-moreau-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-lighthouse-clue",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "CircoLoco Radio's CREEPY Hidden Voice in GTA 6! 'Drive Beyond the Marshes' #gta6 #gtavi #shorts",
+    "youtubeDescription": "Isolate the vocals at 1:48 of Michael Bibi's 'Rhythm of the Night' on CircoLoco Records Radio in GTA 6 and a distorted whisper tells players to drive 'beyond the marshes' — pointing to Moreau Watchtower's creepy midnight radio static and a burning offshore lighthouse!\n\nFind Moreau Watchtower & every unsolved secret pin FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nWhat do you think the CircoLoco whisper leads to?\n\n#GTA6 #GTAVI #CircoLoco #GTA6Mystery #MoreauWatchtower #GTA6EasterEggs #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin Moreau Watchtower & track every unsolved GTA 6 mystery FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Unsolved clue or secret DLC? :)",
+    "tiktokCaption": "GTA 6's CircoLoco Radio hides a creepy whisper at 1:48 telling players 'beyond the marshes'! Pin the midnight Moreau Watchtower on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta6mystery #circoloco #vicecitykey",
+    "instagramCaption": "At 1:48 of 'Rhythm of the Night' on GTA 6's CircoLoco Radio, players isolated a hidden voice warning you to head 'beyond the marshes'! Follow Moreau Watchtower & lighthouse clues on our 16K 3D Map at vicecitykey.com/en.\n\n#gta6 #gtavi #gta6mystery #gta6eastereggs #vicecitykey"
+  }
+}

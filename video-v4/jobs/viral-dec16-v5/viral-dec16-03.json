@@ -1,0 +1,350 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-03",
+  "outputFile": "viral-dec16-03.mp4",
+  "title": "Rockstar Hid WORKING SNOW Weather Inside GTA 6's Files! GTA 6 Online Teaser?! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 37.5,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing GTA 6's hidden snow weather files and GTA 6 Online Summer 2027 holiday plans.",
+    "fullScript": "Modders just unlocked a fully working winter snow system hidden inside GTA 6's game files. Watch our sixteen-K three-D map on ViceCityKey dot com fly down Ocean Beach's neon strip. Snow blankets Vice City palm trees and leaves real tire tracks across streets — fueling rumors it is saved for GTA 6 Online's rumored twenty-twenty-seven launch. Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Want snow events back?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "twenty-twenty-seven": "2027"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 48.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=xZrg8bz3kEw (1080p60 real modded Vice City snow gameplay, bottom:0.78 strips MrCreeperHD cleanly)",
+    "coordAudit": "100% VIRGIN topic. Ocean View Hotel / Ocean Beach strip (2972.1, 1983.8) verified on atlas/5."
+  },
+  "coverMeta": {
+    "accentColor": "#38BDF8",
+    "headlineLine1": "HIDDEN SNOW ENGINE",
+    "headlineLine2": "UNLOCKED IN GTA 6!",
+    "pillText": "VICE CITY SNOW • ONLINE '27",
+    "heroSceneId": "beat-00-snow-hook",
+    "heroOffsetSec": 1.15,
+    "mapSceneId": "beat-01-oceanbeach-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "ocean-beach-snow-weather",
+      "slug": "gta-6-hidden-snow-weather-ocean-beach",
+      "label": "OCEAN BEACH SNOW TEST",
+      "region": "OCEAN BEACH",
+      "u": 2972.1,
+      "v": 1983.8,
+      "tileZ5": "23/16",
+      "badge": "HIDDEN SNOW • ONLINE '27"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-snow-hook",
+      "mode": "gameplay",
+      "anchorText": "Modders just unlocked a fully working winter snow system hidden inside GTA 6's game files.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#38BDF8",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=xZrg8bz3kEw",
+      "clipStartSec": 5.0,
+      "clipEndSec": 13.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.78,
+        "left": 0.24,
+        "right": 0.72,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.56
+      },
+      "clueCircle": {
+        "cx": 0.62,
+        "cy": 0.36,
+        "endCx": 0.6,
+        "endCy": 0.36,
+        "r": 0.2,
+        "rx": 0.22,
+        "ry": 0.22,
+        "label": "SNOW ON PALMS",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "postIt": {
+        "heading": "HIDDEN WEATHER CODE",
+        "lines": [
+          "1. FULL SNOW FALLING",
+          "2. REAL TIRE TRACKS",
+          "3. BUILT FOR ONLINE?"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.35
+      },
+      "startSec": 0.0,
+      "endSec": 6.86
+    },
+    {
+      "id": "beat-01-oceanbeach-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com fly down Ocean Beach's neon strip.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2972.1&y=1983.8&z=16.7&pitch=60.0&bearing=-18.0&flyFrom=2940.0%2C1915.0%2C13.95%2C18.0%2C-38.0&dur=1.08&orbit=10.0",
+      "activePinId": "ocean-beach-snow-weather",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2965.0,
+          1924.0
+        ],
+        [
+          2968.0,
+          1945.0
+        ],
+        [
+          2970.0,
+          1966.0
+        ],
+        [
+          2972.1,
+          1983.8
+        ]
+      ],
+      "routeColor": "#38BDF8",
+      "mapLabelPill": "16K 3D MAP • OCEAN BEACH",
+      "startSec": 6.86,
+      "endSec": 13.72
+    },
+    {
+      "id": "beat-02-snow-tracks",
+      "mode": "gameplay",
+      "anchorText": "Snow blankets Vice City palm trees and leaves real tire tracks across streets —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=xZrg8bz3kEw",
+      "clipStartSec": 23.5,
+      "clipEndSec": 33.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.78,
+        "left": 0.24,
+        "right": 0.72,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.56
+      },
+      "phoneCard": {
+        "appTitle": "WEATHER • ENGINE FILES",
+        "pinTitle": "WINTER SNOW PHYSICS",
+        "regionLabel": "VICE CITY STREET DEFORM",
+        "coordsLabel": "GPS 2972, 1984",
+        "statusBadge": "MODDERS FOUND IN CODE",
+        "accentColor": "#38BDF8",
+        "delaySec": 0.65
+      },
+      "startSec": 13.72,
+      "endSec": 20.122
+    },
+    {
+      "id": "beat-03-online-beach",
+      "mode": "gameplay",
+      "anchorText": "fueling rumors it is saved for GTA 6 Online's rumored twenty-twenty-seven launch.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=xZrg8bz3kEw",
+      "clipStartSec": 145.5,
+      "clipEndSec": 156.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.78,
+        "left": 0.24,
+        "right": 0.72,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.56
+      },
+      "clueCircle": {
+        "cx": 0.62,
+        "cy": 0.78,
+        "endCx": 0.6,
+        "endCy": 0.78,
+        "r": 0.2,
+        "rx": 0.24,
+        "ry": 0.16,
+        "label": "SNOWY OCEAN BEACH",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 20.122,
+      "endSec": 25.61
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Want snow events back?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2972.1&y=1983.8&z=15.35&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "HIDDEN SNOW ENGINE FOUND",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 25.61,
+      "endSec": 37.5
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-snow-hook",
+      "line1": "HIDDEN WINTER SNOW",
+      "line2": "FOUND IN GTA 6 FILES!",
+      "tone": "hook",
+      "pillText": "WORKING WEATHER ENGINE",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 6.86
+    },
+    {
+      "sceneId": "beat-01-oceanbeach-map3d",
+      "line1": "OCEAN BEACH PALM STRIP",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2972, 1984",
+      "pillTone": "clue",
+      "startSec": 6.86,
+      "endSec": 13.72
+    },
+    {
+      "sceneId": "beat-02-snow-tracks",
+      "line1": "REAL SNOW DEFORMATION",
+      "line2": "SNOWFALL + TIRE TRACKS!",
+      "tone": "clue",
+      "pillText": "ACTIVE IN GAME FILES",
+      "pillTone": "clue",
+      "startSec": 13.72,
+      "endSec": 20.122
+    },
+    {
+      "sceneId": "beat-03-online-beach",
+      "line1": "GTA 6 ONLINE TEASER?",
+      "line2": "RUMORED SUMMER 2027!",
+      "tone": "reward",
+      "pillText": "HOLIDAY EVENT CLUE",
+      "pillTone": "reward",
+      "startSec": 20.122,
+      "endSec": 25.61
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 25.61,
+      "endSec": 37.5
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-snow-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-snow-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-oceanbeach-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-online-beach",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "Rockstar Hid WORKING SNOW Weather Inside GTA 6's Files! GTA 6 Online Teaser?! #gta6 #gtavi #shorts",
+    "youtubeDescription": "Modders digging into GTA 6 just activated a fully working snow weather system hidden inside the game files — blanketing Vice City's palm trees and leaving real tire tracks across Ocean Beach ahead of rumored GTA 6 Online seasonal events (Summer 2027 leak)!\n\nExplore Ocean Beach & 100% of Vice City pins FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nWould you play a snowy Vice City Christmas update in GTA 6 Online?\n\n#GTA6 #GTAVI #GTA6Snow #GTA6Online #ViceCity #GTA6Secrets #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Explore snowy Ocean Beach & every GTA 6 secret pin FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Want Christmas snow in Vice City? :)",
+    "tiktokCaption": "Rockstar hid a REAL snow physics system inside GTA 6's files — snow on Vice City palms + deep tire tracks! Explore Ocean Beach on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta6online #gta6snow #vicecitykey",
+    "instagramCaption": "Hidden inside GTA 6's code: working snow physics and real tire tracks blanketing Vice City's Ocean Beach! Built for future GTA 6 Online holiday updates (rumored Summer 2027)? Explore every pin at vicecitykey.com/en.\n\n#gta6 #gtavi #gta6online #vicecity #gta6secrets #vicecitykey"
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "formatVersion": "v5.1",
+  "enableAnalogGlitchFx": false,
+  "jobId": "viral-dec16-01",
+  "outputFile": "viral-dec16-01.mp4",
+  "title": "Niko Bellic's PLATYPUS IV Ship Found in GTA 6?! Secret 290428 Date! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 37.18,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing Niko Bellic's Platypus IV ship Easter egg in GTA 6.",
+    "fullScript": "Niko Bellic's Liberty City ship hides a secret date. Watch our sixteen-K three-D map on ViceCityKey dot com dive straight into Millport's north harbor pier. On its Millport stern sits Platypus Four plus two-nine-zero-four-two-eight — April twenty-ninth, twenty-twenty-eight, marking GTA Four's exact twentieth anniversary! Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Anniversary nod or GTA Four remake?",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "sixteen-K 3D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "Platypus Four": "Platypus IV",
+      "two-nine-zero-four-two-eight": "290428",
+      "GTA Four's": "GTA 4's",
+      "twenty-twenty-eight": "2028"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 12.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "verifiedResearchNotes": {
+    "primaryVideo": "https://www.youtube.com/watch?v=VRKi30Y4_I4 (clean stern closeup 616..622.6s + boat/coastline 609..615.8s & 596..605s)",
+    "coordAudit": "100% VIRGIN topic. Millport cargo pier freighter dock (2523.0, 3042.5) verified directly on atlas/5."
+  },
+  "coverMeta": {
+    "accentColor": "#38BDF8",
+    "headlineLine1": "NIKO'S PLATYPUS IV",
+    "headlineLine2": "SECRET 290428 DATE!",
+    "pillText": "LIBERTY CITY • MILLPORT",
+    "heroSceneId": "beat-00-platypus-hook",
+    "heroOffsetSec": 1.2,
+    "mapSceneId": "beat-01-millport-map3d",
+    "mapOffsetSec": 3.2
+  },
+  "pins": [
+    {
+      "id": "platypus-iv-millport-ship",
+      "slug": "gta-6-platypus-iv-liberty-city-ship-millport",
+      "label": "PLATYPUS IV • MILLPORT",
+      "region": "WANING SANDS",
+      "u": 2523.0,
+      "v": 3042.5,
+      "tileZ5": "19/8",
+      "badge": "LIBERTY CITY • 290428"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-platypus-hook",
+      "mode": "gameplay",
+      "anchorText": "Niko Bellic's Liberty City ship hides a secret date.",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=VRKi30Y4_I4",
+      "clipStartSec": 616.5,
+      "clipEndSec": 621.8,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.1,
+        "bottom": 0.92,
+        "left": 0.16,
+        "right": 0.74,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.54
+      },
+      "clueCircle": {
+        "cx": 0.58,
+        "cy": 0.8,
+        "endCx": 0.58,
+        "endCy": 0.8,
+        "r": 0.16,
+        "rx": 0.22,
+        "ry": 0.12,
+        "label": "SECRET DATE 290428",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "postIt": {
+        "heading": "MILLPORT FREIGHTER",
+        "lines": [
+          "1. PLATYPUS IV HULL",
+          "2. LIBERTY CITY TAG",
+          "3. CODE 290428 = 2028"
+        ],
+        "rotateDeg": -4.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 2.15
+      },
+      "startSec": 0.0,
+      "endSec": 4.647
+    },
+    {
+      "id": "beat-01-millport-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com dive straight into Millport's north harbor pier.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38BDF8",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2523.0&y=3042.5&z=16.75&pitch=60.0&bearing=-26.0&flyFrom=2465.0%2C2990.0%2C13.95%2C18.0%2C-44.0&dur=1.08&orbit=10.0",
+      "activePinId": "platypus-iv-millport-ship",
+      "descentDurationSec": 1.08,
+      "descentEasing": "linear-snappy",
+      "neonTargetStyle": "cyberpunk-holo",
+      "routeWaypoints": [
+        [
+          2480.0,
+          3018.0
+        ],
+        [
+          2492.0,
+          3022.0
+        ],
+        [
+          2502.0,
+          3032.0
+        ],
+        [
+          2502.0,
+          3044.0
+        ],
+        [
+          2518.0,
+          3044.0
+        ],
+        [
+          2523.0,
+          3042.5
+        ]
+      ],
+      "routeColor": "#38BDF8",
+      "mapLabelPill": "16K 3D MAP • MILLPORT PIER",
+      "startSec": 4.647,
+      "endSec": 12.909
+    },
+    {
+      "id": "beat-02-niko-ship-link",
+      "mode": "gameplay",
+      "anchorText": "On its Millport stern sits Platypus Four plus two-nine-zero-four-two-eight —",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=VRKi30Y4_I4",
+      "clipStartSec": 609.0,
+      "clipEndSec": 616.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "brisk",
+          "share": 0.25,
+          "speed": 1.18
+        },
+        {
+          "phase": "realtime",
+          "share": 0.75,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.76,
+        "left": 0.22,
+        "right": 0.7,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "phoneCard": {
+        "appTitle": "WAiNK • HARBOR INTEL",
+        "pinTitle": "PLATYPUS IV SHIP",
+        "regionLabel": "LIBERTY CITY CARGO DOCK",
+        "coordsLabel": "GPS 2523, 3043",
+        "statusBadge": "29 / 04 / 2028 CLUE",
+        "accentColor": "#38BDF8",
+        "delaySec": 0.6
+      },
+      "startSec": 12.909,
+      "endSec": 18.073
+    },
+    {
+      "id": "beat-03-anniversary-payoff",
+      "mode": "gameplay",
+      "anchorText": "April twenty-ninth, twenty-twenty-eight, marking GTA Four's exact twentieth anniversary!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FACC15",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=VRKi30Y4_I4",
+      "clipStartSec": 596.0,
+      "clipEndSec": 605.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.76,
+        "left": 0.24,
+        "right": 0.72,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "clueCircle": {
+        "cx": 0.72,
+        "cy": 0.62,
+        "endCx": 0.7,
+        "endCy": 0.62,
+        "r": 0.18,
+        "rx": 0.2,
+        "ry": 0.16,
+        "label": "LEONIDA HARBOR SKYLINE",
+        "delaySec": 0.35,
+        "holdSec": 1.35
+      },
+      "startSec": 18.073,
+      "endSec": 22.72
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey dot com for every Easter egg pin, one-hundred-percent tracker, and everything hidden in GTA 6. Anniversary nod or GTA Four remake?",
+      "wipeFromPrev": true,
+      "wipeAccent": "#10B981",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2523.0&y=3042.5&z=15.35&pitch=58.0&bearing=14.0&orbit=9.0",
+      "unlockedTitle": "UNLOCKED!",
+      "unlockedSubtitle": "PLATYPUS IV HARBOR PIN",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP • ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 22.72,
+      "endSec": 37.18
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-platypus-hook",
+      "line1": "NIKO'S PLATYPUS IV SHIP",
+      "line2": "FOUND IN GTA 6!",
+      "tone": "hook",
+      "pillText": "CODE 290428 • MILLPORT",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 4.647
+    },
+    {
+      "sceneId": "beat-01-millport-map3d",
+      "line1": "MILLPORT HARBOR DOCK",
+      "line2": "16K 3D MAP LOCATION",
+      "tone": "clue",
+      "pillText": "GPS 2523, 3043",
+      "pillTone": "clue",
+      "startSec": 4.647,
+      "endSec": 12.909
+    },
+    {
+      "sceneId": "beat-02-niko-ship-link",
+      "line1": "LIBERTY CITY FREIGHTER",
+      "line2": "EXACT STERN INSCRIPTION!",
+      "tone": "clue",
+      "pillText": "PLATYPUS IV • 290428",
+      "pillTone": "clue",
+      "startSec": 12.909,
+      "endSec": 18.073
+    },
+    {
+      "sceneId": "beat-03-anniversary-payoff",
+      "line1": "APRIL 29, 2028 DECODE",
+      "line2": "GTA 4 20TH ANNIVERSARY!",
+      "tone": "reward",
+      "pillText": "REMASTER OR TRIBUTE?",
+      "pillTone": "reward",
+      "startSec": 18.073,
+      "endSec": 22.72
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE • SAVE • SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 22.72,
+      "endSec": 37.18
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_hook_clue_active.png",
+      "sceneId": "beat-00-platypus-hook",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_hook_clue_gone.png",
+      "sceneId": "beat-00-platypus-hook",
+      "offsetSec": 2.9
+    },
+    {
+      "name": "qc_map3d_neon_target.png",
+      "sceneId": "beat-01-millport-map3d",
+      "offsetSec": 3.2
+    },
+    {
+      "name": "qc_payoff_reveal.png",
+      "sceneId": "beat-03-anniversary-payoff",
+      "offsetSec": 1.2
+    },
+    {
+      "name": "qc_finale_cta.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 4.5
+    }
+  ],
+  "publishingMeta": {
+    "youtubeTitle": "Niko Bellic's PLATYPUS IV Ship Found in GTA 6?! Secret 290428 Date! #gta6 #gtavi #shorts",
+    "youtubeDescription": "Players spotted a massive cargo ship docked at Millport in GTA 6 named PLATYPUS IV — stamped with 'Liberty City' and the mysterious date code '290428' (April 29, 2028, GTA 4's exact 20th anniversary!).\n\nPin Millport Harbor, Liberty City clues, and track 100% of every Easter egg FREE on our Live 16K 3D Map at https://vicecitykey.com/en\n\nIs Rockstar teasing a Liberty City expansion, a GTA 4 remaster, or just an anniversary nod?\n\n#GTA6 #GTAVI #GTA4 #LibertyCity #PlatypusIV #GTA6EasterEggs #ViceCityKey #Shorts",
+    "youtubePinnedComment": "Pin Millport Harbor & every GTA 6 Liberty City Easter egg FREE on our Live 16K 3D Map & 100% Tracker: https://vicecitykey.com/en — Anniversary nod or GTA 4 remaster tease? :)",
+    "tiktokCaption": "Niko Bellic's Platypus ship is docked in GTA 6's Millport Harbor with 'Liberty City 290428' stamped on the stern! Pin every Easter egg on our 16K 3D Map at ViceCityKey.com! #gta6 #gtavi #gta4 #libertycity #vicecitykey",
+    "instagramCaption": "Look closely at the stern of Millport Harbor's blue freighter in GTA 6: PLATYPUS IV — LIBERTY CITY — 290428 (April 29, 2028 = GTA 4's 20th anniversary!). Explore all pins & our 100% tracker at vicecitykey.com/en.\n\n#gta6 #gtavi #libertycity #gta4 #gta6eastereggs #vicecitykey"
+  }
+}
