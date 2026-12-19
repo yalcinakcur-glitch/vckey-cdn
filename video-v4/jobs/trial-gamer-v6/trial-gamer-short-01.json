@@ -1,0 +1,395 @@
+{
+  "formatVersion": "v5.1",
+  "gamerFontTheme": "russo",
+  "enableAnalogGlitchFx": false,
+  "jobId": "trial-gamer-short-01",
+  "outputFile": "deneme-short-01-gubre-soygunu.mp4",
+  "title": "GENIUS 0-Star Jewelry Heist in GTA 6! Spray Manure & Loot $25,000 Unopposed! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 44.22,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer revealing the genius 0-star manure spreader jewelry store heist trick in GTA 6.",
+    "fullScript": "You can rob GTA 6 luxury jewelry stores with zero wanted stars using a farm manure spreader! Check the wide route on our sixteen-K three-D map on ViceCityKey dot com from North Belville's tractor fields. Now zoom right onto Belville Jewelry Row's exact street curb so you never miss the block. Park the right side at the open doorway and blast manure spray \u2014 armed guards sprint out gagging without a single shot! Crack backroom safe code one-six-three-two, hold Square to sweep twenty-five thousand dollars in diamonds, and subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "one-six-three-two": "1632",
+      "twenty-five thousand dollars": "$25,000",
+      "one-hundred-percent": "100%"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 8.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "coverMeta": {
+    "accentColor": "#34D399",
+    "headlineLine1": "0-STAR JEWELRY HEIST",
+    "headlineLine2": "MANURE SPRAY TRICK!",
+    "pillText": "SAFE CODE 1632 \u2022 $25,000",
+    "heroSceneId": "beat-00-manure-hook",
+    "heroOffsetSec": 1.2,
+    "mapSceneId": "beat-01b-street-curb-map3d",
+    "mapOffsetSec": 2.2
+  },
+  "pins": [
+    {
+      "id": "belville-jewelry-row",
+      "slug": "gta-6-belville-roval-blanc-jewelry-heist",
+      "label": "BELVILLE JEWELRY ROW",
+      "region": "BELVILLE",
+      "u": 2592.5,
+      "v": 2252.5,
+      "tileZ5": "20/14",
+      "badge": "SAFE 1632 \u2022 $25K LOOT"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-manure-hook",
+      "mode": "gameplay",
+      "anchorText": "You can rob GTA 6 luxury jewelry stores with zero wanted stars using a farm manure spreader!",
+      "wipeFromPrev": false,
+      "wipeAccent": "#34D399",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=_ajbsMu7bDs",
+      "clipStartSec": 48.2,
+      "clipEndSec": 56.1,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.84,
+        "left": 0.16,
+        "right": 0.86,
+        "zoom": 1.0,
+        "focusX": 0.56,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.58,
+        "cy": 0.5,
+        "endCx": 0.6,
+        "endCy": 0.5,
+        "r": 0.18,
+        "rx": 0.22,
+        "ry": 0.16,
+        "label": "RED MANURE SPREADER",
+        "delaySec": 0.35,
+        "holdSec": 1.45
+      },
+      "startSec": 0.0,
+      "endSec": 6.712
+    },
+    {
+      "id": "beat-01a-wide-overview-map3d",
+      "mode": "map3d",
+      "anchorText": "Check the wide route on our sixteen-K three-D map on ViceCityKey dot com from North Belville's tractor fields.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2546.0&y=2365.0&z=13.55&pitch=28.0&bearing=-18.0&camStyle=wide_overview&orbit=4.5",
+      "activePinId": "belville-jewelry-row",
+      "routeWaypoints": [
+        [
+          2498.5,
+          2483.0
+        ],
+        [
+          2512.0,
+          2481.0
+        ],
+        [
+          2522.0,
+          2442.0
+        ],
+        [
+          2536.0,
+          2394.0
+        ],
+        [
+          2552.0,
+          2345.0
+        ],
+        [
+          2569.0,
+          2298.0
+        ],
+        [
+          2584.0,
+          2266.0
+        ],
+        [
+          2592.5,
+          2252.5
+        ]
+      ],
+      "routeColor": "#38EFFF",
+      "mapLabelPill": "WIDE 16K 3D ROUTE \u2022 FARM TO BELVILLE",
+      "startSec": 6.712,
+      "endSec": 13.819
+    },
+    {
+      "id": "beat-01b-street-curb-map3d",
+      "mode": "map3d",
+      "anchorText": "Now zoom right onto Belville Jewelry Row's exact street curb so you never miss the block.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2592.5&y=2252.5&z=17.42&pitch=62.0&bearing=112.0&flyFrom=2572.0%2C2295.0%2C15.35%2C48.0%2C86.0&dur=0.95&camStyle=street_close&orbit=9.0",
+      "activePinId": "belville-jewelry-row",
+      "routeWaypoints": [
+        [
+          2498.5,
+          2483.0
+        ],
+        [
+          2512.0,
+          2481.0
+        ],
+        [
+          2522.0,
+          2442.0
+        ],
+        [
+          2536.0,
+          2394.0
+        ],
+        [
+          2552.0,
+          2345.0
+        ],
+        [
+          2569.0,
+          2298.0
+        ],
+        [
+          2584.0,
+          2266.0
+        ],
+        [
+          2592.5,
+          2252.5
+        ]
+      ],
+      "routeColor": "#34D399",
+      "mapLabelPill": "EXACT STREET CURB \u2022 ROVAL & BLANC",
+      "startSec": 13.819,
+      "endSec": 20.136
+    },
+    {
+      "id": "beat-02-guards-flee",
+      "mode": "gameplay",
+      "anchorText": "Park the right side at the open doorway and blast manure spray \u2014 armed guards sprint out gagging without a single shot!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=_ajbsMu7bDs",
+      "clipStartSec": 31.5,
+      "clipEndSec": 42.98,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "approach",
+          "share": 1.0,
+          "speed": 1.18
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.84,
+        "left": 0.18,
+        "right": 0.84,
+        "zoom": 1.0,
+        "focusX": 0.52,
+        "focusY": 0.48
+      },
+      "postIt": {
+        "heading": "0-STAR CONTROLS",
+        "lines": [
+          "PARK RIGHT SIDE",
+          "L1/LB: MANURE SPRAY",
+          "R1/RB: CLEAR GUARDS"
+        ],
+        "rotateDeg": -3.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 0.45
+      },
+      "startSec": 20.136,
+      "endSec": 28.822
+    },
+    {
+      "id": "beat-03-loot-cases",
+      "mode": "gameplay",
+      "anchorText": "Crack backroom safe code one-six-three-two, hold Square to sweep twenty-five thousand dollars in diamonds,",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=_ajbsMu7bDs",
+      "clipStartSec": 84.0,
+      "clipEndSec": 93.0,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.84,
+        "left": 0.18,
+        "right": 0.84,
+        "zoom": 1.0,
+        "focusX": 0.52,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.54,
+        "cy": 0.48,
+        "endCx": 0.56,
+        "endCy": 0.5,
+        "r": 0.18,
+        "rx": 0.22,
+        "ry": 0.17,
+        "label": "HOLD SQUARE / X SWEEP",
+        "delaySec": 0.35,
+        "holdSec": 1.45
+      },
+      "startSec": 28.822,
+      "endSec": 34.349
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "and subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2592.5&y=2252.5&z=16.15&pitch=58.0&bearing=24.0&orbit=9.0",
+      "unlockedTitle": "0-STAR HEIST UNLOCKED!",
+      "unlockedSubtitle": "SAFE CODE 1632 \u2022 $25,000 DIAMOND HAUL",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP \u2022 ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 34.349,
+      "endSec": 44.22
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-manure-hook",
+      "line1": "GENIUS 0-STAR HEIST",
+      "line2": "SPRAY MANURE & LOOT!",
+      "tone": "hook",
+      "pillText": "0 SHOTS \u2022 $25,000 HAUL",
+      "pillTone": "reward",
+      "startSec": 0.0,
+      "endSec": 6.712
+    },
+    {
+      "sceneId": "beat-01a-wide-overview-map3d",
+      "line1": "16K 3D MAP \u2022 STEP 1",
+      "line2": "WIDE FARM-TO-CITY ROUTE",
+      "tone": "clue",
+      "pillText": "NORTH BELVILLE -> JEWELRY ROW",
+      "pillTone": "clue",
+      "startSec": 6.712,
+      "endSec": 13.819
+    },
+    {
+      "sceneId": "beat-01b-street-curb-map3d",
+      "line1": "EXACT STREET ZOOM",
+      "line2": "ROVAL & BLANC JEWELRY!",
+      "tone": "reward",
+      "pillText": "GPS 2593, 2253 \u2022 BELVILLE",
+      "pillTone": "reward",
+      "startSec": 13.819,
+      "endSec": 20.136
+    },
+    {
+      "sceneId": "beat-02-guards-flee",
+      "line1": "AIM TRAILER RIGHT SIDE",
+      "line2": "GUARDS RUN OUT GAGGING!",
+      "tone": "hook",
+      "pillText": "HOLD L1/LB -> R1/RB SPRAY",
+      "pillTone": "clue",
+      "startSec": 20.136,
+      "endSec": 28.822
+    },
+    {
+      "sceneId": "beat-03-loot-cases",
+      "line1": "SAFE CODE: 1632",
+      "line2": "SWEEP $25,000 CLEAN!",
+      "tone": "reward",
+      "pillText": "HOLD SQUARE / X \u2022 YASMANI FENCE",
+      "pillTone": "reward",
+      "startSec": 28.822,
+      "endSec": 34.349
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE \u2022 SAVE \u2022 SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 34.349,
+      "endSec": 44.22
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_01_hook.png",
+      "sceneId": "beat-00-manure-hook",
+      "offsetSec": 1.0
+    },
+    {
+      "name": "qc_02_map_wide.png",
+      "sceneId": "beat-01a-wide-overview-map3d",
+      "offsetSec": 2.0
+    },
+    {
+      "name": "qc_03_map_street.png",
+      "sceneId": "beat-01b-street-curb-map3d",
+      "offsetSec": 2.2
+    },
+    {
+      "name": "qc_04_loot.png",
+      "sceneId": "beat-03-loot-cases",
+      "offsetSec": 1.1
+    },
+    {
+      "name": "qc_05_finale.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 3.5
+    }
+  ]
+}

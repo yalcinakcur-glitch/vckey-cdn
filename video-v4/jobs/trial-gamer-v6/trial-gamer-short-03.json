@@ -1,0 +1,324 @@
+{
+  "formatVersion": "v5.1",
+  "gamerFontTheme": "teko",
+  "enableAnalogGlitchFx": false,
+  "jobId": "trial-gamer-short-03",
+  "outputFile": "deneme-short-03-otonom-polis-arabasi.mp4",
+  "title": "This GTA 6 Car LOCKS YOU IN & Drives to Police! How to Escape & Steal It! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 41.98,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer warning players about GTA 6's self-driving Coil car police lockdown trap and how to defeat it.",
+    "fullScript": "Hotwire a keyless Coil electric car in GTA 6 and it locks you inside and drives you straight to the police! See the Crosstown district on our sixteen-K three-D map on ViceCityKey dot com before diving right onto the exact EV charging curb. Once Autonomous Security triggers, your steering dies \u2014 smash the side glass with Break Window and vault out before the precinct gate! Or run Key Cloner outside the door first to disable the lockdown and steal any Coil clean! Subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "one-hundred-percent": "100%"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 22.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "coverMeta": {
+    "accentColor": "#38EFFF",
+    "headlineLine1": "CAR ARRESTS YOU?!",
+    "headlineLine2": "COIL TRAP ESCAPE!",
+    "pillText": "AUTONOMOUS SECURITY BYPASS",
+    "heroSceneId": "beat-00-coil-hook",
+    "heroOffsetSec": 1.1,
+    "mapSceneId": "beat-01-hold-street-map3d",
+    "mapOffsetSec": 3.4
+  },
+  "pins": [
+    {
+      "id": "crosstown-coil-ev-charger",
+      "slug": "gta-6-crosstown-coil-ev-charging-bay",
+      "label": "COIL EV BAY \u2022 CROSSTOWN",
+      "region": "CROSSTOWN",
+      "u": 2530.4,
+      "v": 2067.5,
+      "tileZ5": "19/15",
+      "badge": "COIL EV SPAWN"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-coil-hook",
+      "mode": "gameplay",
+      "anchorText": "Hotwire a keyless Coil electric car in GTA 6 and it locks you inside and drives you straight to the police!",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=N4wqZn1tJ6U",
+      "clipStartSec": 9.5,
+      "clipEndSec": 19.01,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.81,
+        "left": 0.18,
+        "right": 0.82,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.46
+      },
+      "clueCircle": {
+        "cx": 0.54,
+        "cy": 0.48,
+        "endCx": 0.54,
+        "endCy": 0.48,
+        "r": 0.18,
+        "rx": 0.22,
+        "ry": 0.17,
+        "label": "COIL A.S.S. LOCKDOWN",
+        "delaySec": 0.35,
+        "holdSec": 1.45
+      },
+      "startSec": 0.0,
+      "endSec": 8.317
+    },
+    {
+      "id": "beat-01-hold-street-map3d",
+      "mode": "map3d",
+      "anchorText": "See the Crosstown district on our sixteen-K three-D map on ViceCityKey dot com before diving right onto the exact EV charging curb.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2530.4&y=2067.5&z=17.45&pitch=62.0&bearing=74.0&flyFrom=2475.0%2C2055.0%2C13.15%2C18.0%2C38.0&dur=1.45&camStyle=hold_then_street&orbit=9.0",
+      "activePinId": "crosstown-coil-ev-charger",
+      "routeWaypoints": [
+        [
+          2478.0,
+          2068.0
+        ],
+        [
+          2496.0,
+          2068.0
+        ],
+        [
+          2514.0,
+          2067.8
+        ],
+        [
+          2524.0,
+          2067.6
+        ],
+        [
+          2530.4,
+          2067.5
+        ]
+      ],
+      "routeColor": "#38EFFF",
+      "mapLabelPill": "CROSSTOWN EV CURB \u2022 GPS 2530, 2068",
+      "startSec": 8.317,
+      "endSec": 17.03
+    },
+    {
+      "id": "beat-02-break-window",
+      "mode": "gameplay",
+      "anchorText": "Once Autonomous Security triggers, your steering dies \u2014 smash the side glass with Break Window and vault out before the precinct gate!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=N4wqZn1tJ6U",
+      "clipStartSec": 27.5,
+      "clipEndSec": 38.75,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "approach",
+          "share": 1.0,
+          "speed": 1.15
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.81,
+        "left": 0.18,
+        "right": 0.82,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.46
+      },
+      "postIt": {
+        "heading": "COIL ESCAPE",
+        "lines": [
+          "STEERING DISABLED!",
+          "HIT 'BREAK WINDOW'",
+          "VAULT OUT BEFORE PD"
+        ],
+        "rotateDeg": -3.5,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 0.4
+      },
+      "startSec": 17.03,
+      "endSec": 25.743
+    },
+    {
+      "id": "beat-03-precinct-cloner",
+      "mode": "gameplay",
+      "anchorText": "Or run Key Cloner outside the door first to disable the lockdown and steal any Coil clean!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=N4wqZn1tJ6U",
+      "clipStartSec": 69.0,
+      "clipEndSec": 77.5,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.05
+        }
+      ],
+      "videoCrop": {
+        "top": 0.04,
+        "bottom": 0.81,
+        "left": 0.18,
+        "right": 0.82,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.46
+      },
+      "clueCircle": {
+        "cx": 0.52,
+        "cy": 0.52,
+        "endCx": 0.52,
+        "endCy": 0.5,
+        "r": 0.18,
+        "rx": 0.22,
+        "ry": 0.16,
+        "label": "KEY CLONER = FULL CONTROL",
+        "delaySec": 0.3,
+        "holdSec": 1.35
+      },
+      "startSec": 25.743,
+      "endSec": 32.476
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2530.4&y=2067.5&z=16.20&pitch=58.0&bearing=-22.0&orbit=9.0",
+      "unlockedTitle": "COIL SECURITY BYPASSED!",
+      "unlockedSubtitle": "ALL 127 EV & SUPERCAR PINS LIVE",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP \u2022 ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 32.476,
+      "endSec": 41.98
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-coil-hook",
+      "line1": "SELF-DRIVING GTA 6 CAR",
+      "line2": "LOCKS & ARRESTS YOU?!",
+      "tone": "warning",
+      "pillText": "COIL AUTONOMOUS TRAP!",
+      "pillTone": "warning",
+      "startSec": 0.0,
+      "endSec": 8.317
+    },
+    {
+      "sceneId": "beat-01-hold-street-map3d",
+      "line1": "16K 3D DISTRICT -> CURB",
+      "line2": "CROSSTOWN EV STATION!",
+      "tone": "clue",
+      "pillText": "GPS 2530, 2068 \u2022 VICECITYKEY.COM",
+      "pillTone": "clue",
+      "startSec": 8.317,
+      "endSec": 17.03
+    },
+    {
+      "sceneId": "beat-02-break-window",
+      "line1": "TRAPPED INSIDE?",
+      "line2": "SMASH GLASS & VAULT OUT!",
+      "tone": "hook",
+      "pillText": "TRIGGER 'BREAK WINDOW' PROMPT",
+      "pillTone": "hook",
+      "startSec": 17.03,
+      "endSec": 25.743
+    },
+    {
+      "sceneId": "beat-03-precinct-cloner",
+      "line1": "HOW TO STEAL IT CLEAN",
+      "line2": "RUN KEY CLONER FIRST!",
+      "tone": "reward",
+      "pillText": "DISABLES POLICE AUTO-DRIVE",
+      "pillTone": "reward",
+      "startSec": 25.743,
+      "endSec": 32.476
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE \u2022 SAVE \u2022 SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 32.476,
+      "endSec": 41.98
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_01_hook.png",
+      "sceneId": "beat-00-coil-hook",
+      "offsetSec": 0.9
+    },
+    {
+      "name": "qc_02_map_wide.png",
+      "sceneId": "beat-01-hold-street-map3d",
+      "offsetSec": 0.45
+    },
+    {
+      "name": "qc_03_map_street.png",
+      "sceneId": "beat-01-hold-street-map3d",
+      "offsetSec": 3.4
+    },
+    {
+      "name": "qc_04_cloner.png",
+      "sceneId": "beat-03-precinct-cloner",
+      "offsetSec": 1.0
+    },
+    {
+      "name": "qc_05_finale.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 3.5
+    }
+  ]
+}

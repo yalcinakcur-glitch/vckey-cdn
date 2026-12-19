@@ -1,0 +1,324 @@
+{
+  "formatVersion": "v5.1",
+  "gamerFontTheme": "blackops",
+  "enableAnalogGlitchFx": false,
+  "jobId": "trial-gamer-short-02",
+  "outputFile": "deneme-short-02-supercar-tracker.mp4",
+  "title": "Bypass RED Supercar Trackers in GTA 6! Secret Partner Trick = 0 Cops! #gta6 #gtavi #shorts",
+  "locale": "en-US",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "estimatedDurationSec": 40.54,
+  "brandBadge": {
+    "logoSrc": "brand/vckey-key-logo.png",
+    "brandName": "ViceCityKey",
+    "persistentDomainText": "VICECITYKEY.COM",
+    "alwaysVisible": true
+  },
+  "centerWatermark": {
+    "text": "vicecitykey.com",
+    "opacity": 0.14,
+    "fontSizePx": 27,
+    "letterSpacingEm": 0.14,
+    "alwaysVisible": true
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voiceName": "Orus",
+    "speed": 1.0,
+    "actingPrompt": "Charismatic insider gamer sharing the genius AI partner trick to steal Red-Tracker supercars in GTA 6 with zero cops.",
+    "fullScript": "Stop getting swarmed by cops when stealing red-tracker supercars in GTA 6! Watch our sixteen-K three-D map on ViceCityKey dot com plunge from the full North Vice skyline right onto the exact supercar street curb. Pop the keyless door silently with Key Cloner, then do not get in \u2014 command your AI partner to Wait In the exotic! Drive a clean lead car and tap Follow Me \u2014 AI driving completely bypasses the red police tracker all the way to Randy's garage! Subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+    "captionDisplayReplacements": {
+      "sixteen-K three-D": "16K 3D",
+      "ViceCityKey dot com": "ViceCityKey.com",
+      "one-hundred-percent": "100%"
+    }
+  },
+  "audio": {
+    "bgmSrc": "audio/vicecity_bgm_master.mp3",
+    "bgmStartOffsetSec": 16.0,
+    "antiClickFadeMs": 16,
+    "zeroSyntheticBeeps": true
+  },
+  "logoSrc": "brand/vckey-key-logo.png",
+  "coverMeta": {
+    "accentColor": "#FF2E7E",
+    "headlineLine1": "BYPASS RED TRACKERS",
+    "headlineLine2": "0-COP SUPERCAR TRICK!",
+    "pillText": "AI PARTNER EXPLOIT",
+    "heroSceneId": "beat-00-tracker-hook",
+    "heroOffsetSec": 1.1,
+    "mapSceneId": "beat-01-deep-plunge-map3d",
+    "mapOffsetSec": 3.5
+  },
+  "pins": [
+    {
+      "id": "north-vice-red-tracker-exotic",
+      "slug": "gta-6-red-tracker-supercar-spawn",
+      "label": "EXOTIC SPAWN \u2022 NORTH VICE",
+      "region": "VICE CITY NORTH",
+      "u": 2754.9,
+      "v": 2506.0,
+      "tileZ5": "21/12",
+      "badge": "RED TRACKER BYPASS"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "beat-00-tracker-hook",
+      "mode": "gameplay",
+      "anchorText": "Stop getting swarmed by cops when stealing red-tracker supercars in GTA 6!",
+      "wipeFromPrev": false,
+      "wipeAccent": "#FF2E7E",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 1.2,
+      "clipEndSec": 8.4,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.03,
+        "bottom": 0.82,
+        "left": 0.18,
+        "right": 0.84,
+        "zoom": 1.0,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.48,
+        "cy": 0.48,
+        "endCx": 0.5,
+        "endCy": 0.48,
+        "r": 0.18,
+        "rx": 0.21,
+        "ry": 0.16,
+        "label": "KEY CLONER UNLOCK",
+        "delaySec": 0.3,
+        "holdSec": 1.4
+      },
+      "startSec": 0.0,
+      "endSec": 4.589
+    },
+    {
+      "id": "beat-01-deep-plunge-map3d",
+      "mode": "map3d",
+      "anchorText": "Watch our sixteen-K three-D map on ViceCityKey dot com plunge from the full North Vice skyline right onto the exact supercar street curb.",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2754.9&y=2506.0&z=17.48&pitch=62.0&bearing=-28.0&flyFrom=2640.0%2C2390.0%2C12.85%2C14.0%2C-54.0&dur=1.85&camStyle=deep_plunge&orbit=9.0",
+      "activePinId": "north-vice-red-tracker-exotic",
+      "routeWaypoints": [
+        [
+          2698.0,
+          2472.0
+        ],
+        [
+          2716.0,
+          2482.0
+        ],
+        [
+          2732.0,
+          2494.0
+        ],
+        [
+          2746.0,
+          2504.0
+        ],
+        [
+          2754.9,
+          2506.0
+        ]
+      ],
+      "routeColor": "#FF2E7E",
+      "mapLabelPill": "MACRO TO EXACT STREET \u2022 GPS 2755, 2506",
+      "startSec": 4.589,
+      "endSec": 13.385
+    },
+    {
+      "id": "beat-02-partner-command",
+      "mode": "gameplay",
+      "anchorText": "Pop the keyless door silently with Key Cloner, then do not get in \u2014 command your AI partner to Wait In the exotic!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 33.5,
+      "clipEndSec": 44.21,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.08
+        }
+      ],
+      "videoCrop": {
+        "top": 0.03,
+        "bottom": 0.82,
+        "left": 0.18,
+        "right": 0.84,
+        "zoom": 1.0,
+        "focusX": 0.52,
+        "focusY": 0.48
+      },
+      "postIt": {
+        "heading": "PARTNER BYPASS",
+        "lines": [
+          "1. CLONE DOOR LOCK",
+          "2. D-PAD: 'WAIT IN'",
+          "3. D-PAD: 'FOLLOW ME'"
+        ],
+        "rotateDeg": -3.0,
+        "side": "left",
+        "vertical": "upper",
+        "delaySec": 0.4
+      },
+      "startSec": 13.385,
+      "endSec": 22.181
+    },
+    {
+      "id": "beat-03-clean-garage",
+      "mode": "gameplay",
+      "anchorText": "Drive a clean lead car and tap Follow Me \u2014 AI driving completely bypasses the red police tracker all the way to Randy's garage!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 122.0,
+      "clipEndSec": 133.78,
+      "stripSourceAudio": true,
+      "speedRamp": [
+        {
+          "phase": "approach",
+          "share": 1.0,
+          "speed": 1.15
+        }
+      ],
+      "videoCrop": {
+        "top": 0.03,
+        "bottom": 0.82,
+        "left": 0.18,
+        "right": 0.84,
+        "zoom": 1.0,
+        "focusX": 0.52,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.52,
+        "cy": 0.48,
+        "endCx": 0.52,
+        "endCy": 0.48,
+        "r": 0.18,
+        "rx": 0.22,
+        "ry": 0.16,
+        "label": "0-STAR CHOP SHOP DROP",
+        "delaySec": 0.35,
+        "holdSec": 1.4
+      },
+      "startSec": 22.181,
+      "endSec": 31.36
+    },
+    {
+      "id": "beat-04-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share \u2014 visit ViceCityKey dot com for every Easter egg pin, our one-hundred-percent completion tracker, and everything hidden in GTA 6!",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2754.9&y=2506.0&z=16.20&pitch=58.0&bearing=18.0&orbit=9.0",
+      "unlockedTitle": "0-COP SUPERCAR UNLOCKED!",
+      "unlockedSubtitle": "ALL 304+ RARE EXOTIC PINS LIVE",
+      "unlockedCta": "16K 3D MAP & 100% TRACKER AT VICECITYKEY.COM",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "16K 3D MAP \u2022 ALL EASTER EGGS & 100% TRACKER",
+        "domain": "VICECITYKEY.COM"
+      },
+      "startSec": 31.36,
+      "endSec": 40.54
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "beat-00-tracker-hook",
+      "line1": "RED SUPERCAR TRACKER?",
+      "line2": "STEAL IT WITH 0 COPS!",
+      "tone": "hook",
+      "pillText": "SECRET AI PARTNER TRICK",
+      "pillTone": "hook",
+      "startSec": 0.0,
+      "endSec": 4.589
+    },
+    {
+      "sceneId": "beat-01-deep-plunge-map3d",
+      "line1": "16K 3D DEEP STREET DIVE",
+      "line2": "EXACT SUPERCAR CURB!",
+      "tone": "clue",
+      "pillText": "GPS 2755, 2506 \u2022 VICECITYKEY.COM",
+      "pillTone": "clue",
+      "startSec": 4.589,
+      "endSec": 13.385
+    },
+    {
+      "sceneId": "beat-02-partner-command",
+      "line1": "DO NOT DRIVE IT YOURSELF",
+      "line2": "PUT AI PARTNER INSIDE!",
+      "tone": "warning",
+      "pillText": "D-PAD: WAIT IN -> FOLLOW ME",
+      "pillTone": "clue",
+      "startSec": 13.385,
+      "endSec": 22.181
+    },
+    {
+      "sceneId": "beat-03-clean-garage",
+      "line1": "TRACKER NEVER PINGS!",
+      "line2": "REGISTER FREE AT GARAGE!",
+      "tone": "reward",
+      "pillText": "0 STARS \u2022 KEEP ANY EXOTIC",
+      "pillTone": "reward",
+      "startSec": 22.181,
+      "endSec": 31.36
+    },
+    {
+      "sceneId": "beat-04-finale-cta",
+      "line1": "SUBSCRIBE \u2022 SAVE \u2022 SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "VICECITYKEY.COM",
+      "pillTone": "reward",
+      "startSec": 31.36,
+      "endSec": 40.54
+    }
+  ],
+  "qcStills": [
+    {
+      "name": "qc_01_hook.png",
+      "sceneId": "beat-00-tracker-hook",
+      "offsetSec": 0.9
+    },
+    {
+      "name": "qc_02_map_start.png",
+      "sceneId": "beat-01-deep-plunge-map3d",
+      "offsetSec": 0.35
+    },
+    {
+      "name": "qc_03_map_street.png",
+      "sceneId": "beat-01-deep-plunge-map3d",
+      "offsetSec": 3.4
+    },
+    {
+      "name": "qc_04_garage.png",
+      "sceneId": "beat-03-clean-garage",
+      "offsetSec": 1.0
+    },
+    {
+      "name": "qc_05_finale.png",
+      "sceneId": "beat-04-finale-cta",
+      "offsetSec": 3.5
+    }
+  ]
+}
