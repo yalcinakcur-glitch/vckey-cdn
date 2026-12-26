@@ -425,9 +425,9 @@ def mode_prepare(job_id: str) -> None:
     vo_wav = j_work / "vo.wav"
     vo_end_sec, total_dur_sec = v5.prepare_orus_vo_wav(job_id, vo_wav)
     job.setdefault("headers", [])
-    scenes, _, words, vo_end_sec, total_dur_sec = v5.align_words_and_cues(vo_wav, asr, job, total_dur_sec)
+    scenes, aligned_headers, words, vo_end_sec, total_dur_sec = v5.align_words_and_cues(vo_wav, asr, job, total_dur_sec)
     scenes = normalize_scenes_for_16x9(job, scenes)
-    headers = build_headers_from_job(job, scenes)
+    headers = aligned_headers if aligned_headers else build_headers_from_job(job, scenes)
 
     bgm_mp3 = REPO_ROOT / "youtube-kit" / "assets" / "vicecity_bgm_master.mp3"
     master_wav = prep_out / "master_48k.wav"
