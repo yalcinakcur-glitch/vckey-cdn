@@ -1,0 +1,98 @@
+name: ViceCityKey Investigative Documentary 16:9 Long-Form (8 Shards)
+
+on:
+  push:
+    branches:
+      - render-queue
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install FFmpeg + Whisper CPU + Remotion & Chromium
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
+          pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu torch transformers numpy
+          cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Prepare Whisper + 48kHz Audio + 1280x720 Thumbnail + 8-Shard Plan
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode prepare --job-id lf-dlc-opt1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prep-lf-dlc-opt1
+          path: /tmp/lf_out/prep/
+          if-no-files-found: error
+          retention-days: 3
+
+  render-shards:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard_idx: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: prep-lf-dlc-opt1
+          path: /tmp/lf_prep
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install FFmpeg + Remotion & Playwright Chromium
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
+          cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Render 16:9 60 FPS Documentary Shard ${{ matrix.shard_idx }}
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode shard --job-id lf-dlc-opt1 --shard-idx ${{ matrix.shard_idx }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-lf-dlc-opt1-${{ matrix.shard_idx }}
+          path: /tmp/lf_out/
+          if-no-files-found: error
+          retention-days: 3
+
+  assemble:
+    needs: render-shards
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/lf_shards
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install FFmpeg
+        run: sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Assemble Final 1920x1080 60 FPS Documentary & Thumbnails
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode assemble --job-id lf-dlc-opt1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: longform-final-lf-dlc-opt1
+          path: /tmp/lf_out/
+          if-no-files-found: error
+          retention-days: 14
