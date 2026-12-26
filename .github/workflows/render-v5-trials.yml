@@ -29,10 +29,10 @@ jobs:
           pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu torch transformers numpy
           cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - name: Prepare Whisper + 48kHz Audio + 1280x720 Thumbnail + 8-Shard Plan
-        run: python3 -u scripts/cloud/gha_runner_longform.py --mode prepare --job-id lf-dlc-opt1
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode prepare --job-id lf-dlc-opt2
       - uses: actions/upload-artifact@v4
         with:
-          name: prep-lf-dlc-opt1
+          name: prep-lf-dlc-opt2
           path: /tmp/lf_out/prep/
           if-no-files-found: error
           retention-days: 3
@@ -51,7 +51,7 @@ jobs:
           fetch-depth: 1
       - uses: actions/download-artifact@v4
         with:
-          name: prep-lf-dlc-opt1
+          name: prep-lf-dlc-opt2
           path: /tmp/lf_prep
       - uses: actions/setup-node@v4
         with:
@@ -64,10 +64,10 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
           cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - name: Render 16:9 60 FPS Documentary Shard ${{ matrix.shard_idx }}
-        run: python3 -u scripts/cloud/gha_runner_longform.py --mode shard --job-id lf-dlc-opt1 --shard-idx ${{ matrix.shard_idx }}
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode shard --job-id lf-dlc-opt2 --shard-idx ${{ matrix.shard_idx }}
       - uses: actions/upload-artifact@v4
         with:
-          name: shard-lf-dlc-opt1-${{ matrix.shard_idx }}
+          name: shard-lf-dlc-opt2-${{ matrix.shard_idx }}
           path: /tmp/lf_out/
           if-no-files-found: error
           retention-days: 3
@@ -89,10 +89,10 @@ jobs:
       - name: Install FFmpeg
         run: sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
       - name: Assemble Final 1920x1080 60 FPS Documentary & Thumbnails
-        run: python3 -u scripts/cloud/gha_runner_longform.py --mode assemble --job-id lf-dlc-opt1
+        run: python3 -u scripts/cloud/gha_runner_longform.py --mode assemble --job-id lf-dlc-opt2
       - uses: actions/upload-artifact@v4
         with:
-          name: longform-final-lf-dlc-opt1
+          name: longform-final-lf-dlc-opt2
           path: /tmp/lf_out/
           if-no-files-found: error
           retention-days: 14
