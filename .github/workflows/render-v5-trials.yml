@@ -64,6 +64,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: shorts-v51-${{ matrix.shard }}
-          path: /tmp/v5_out/
+          path: cloud-out/
           if-no-files-found: error
           retention-days: 7
