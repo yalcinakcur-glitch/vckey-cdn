@@ -103,6 +103,7 @@
         "holdSec": 1.5
       },
       "postIt": {
+        "rotateDeg": -4.2,
         "heading": "MILE ZERO SAM RULE",
         "lines": [
           "1. SUV GATE BREACH",
@@ -183,6 +184,11 @@
       "unlockedTitle": "FLY BELOW 45M RADAR!",
       "unlockedSubtitle": "CH. 2+ • BREACH MILE ZERO APRON",
       "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      },
       "finaleCtaCard": {
         "headline": "SUBSCRIBE + SAVE & SHARE",
         "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",

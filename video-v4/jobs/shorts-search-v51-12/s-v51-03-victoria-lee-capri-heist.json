@@ -103,6 +103,7 @@
         "holdSec": 1.5
       },
       "postIt": {
+        "rotateDeg": -4.2,
         "heading": "VICTORIA LEE CAPRI",
         "lines": [
           "1. REAR SERVICE ALLEY",
@@ -171,6 +172,11 @@
       "unlockedTitle": "JEWELRY SAFE: 6558",
       "unlockedSubtitle": "CH. 2+ • 0-STAR ESCAPE",
       "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      },
       "finaleCtaCard": {
         "headline": "SUBSCRIBE + SAVE & SHARE",
         "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",

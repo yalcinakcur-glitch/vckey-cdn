@@ -103,6 +103,7 @@
         "holdSec": 1.5
       },
       "postIt": {
+        "rotateDeg": -4.2,
         "heading": "RICHARDSON 0-STAR",
         "lines": [
           "1. CUT ALLEY CCTV BOX",
@@ -195,6 +196,11 @@
       "unlockedTitle": "DOWNTOWN CODE: 6815",
       "unlockedSubtitle": "CH. 2+ • NON-LETHAL STEALTH",
       "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      },
       "finaleCtaCard": {
         "headline": "SUBSCRIBE + SAVE & SHARE",
         "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",

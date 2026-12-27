@@ -103,6 +103,7 @@
         "holdSec": 1.5
       },
       "postIt": {
+        "rotateDeg": -4.2,
         "heading": "CASA GUARDIA 4/4",
         "lines": [
           "1. SAFE CODE: 1965",
@@ -179,6 +180,11 @@
       "unlockedTitle": "CASA GUARDIA 1965 FIX!",
       "unlockedSubtitle": "CH. 2+ FREE-ROAM • NO KEY CLONER",
       "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "ctaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      },
       "finaleCtaCard": {
         "headline": "SUBSCRIBE + SAVE & SHARE",
         "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
