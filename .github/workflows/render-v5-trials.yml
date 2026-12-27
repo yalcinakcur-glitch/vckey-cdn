@@ -1,4 +1,4 @@
-name: ViceCityKey 12 Format v5.1 Shorts (6 Parallel Shards @ 60 FPS)
+name: ViceCityKey 12 Format v5.1 Shorts (12 Parallel Shards @ 60 FPS)
 
 on:
   push:
@@ -12,23 +12,36 @@ permissions:
 jobs:
   render-shorts-shard:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 55
     strategy:
       fail-fast: false
+      max-parallel: 12
       matrix:
         include:
           - shard: s0
-            jobs: "s-v51-01-casa-guardia-3of4-fix s-v51-02-richardson-jewelry-0star"
+            job_id: "s-v51-01-casa-guardia-3of4-fix"
           - shard: s1
-            jobs: "s-v51-03-victoria-lee-capri-heist s-v51-04-silenced-nipper-spy-ship"
+            job_id: "s-v51-02-richardson-jewelry-0star"
           - shard: s2
-            jobs: "s-v51-05-red-tracker-icon-fix s-v51-06-snap-gun-contextual-truth"
+            job_id: "s-v51-03-victoria-lee-capri-heist"
           - shard: s3
-            jobs: "s-v51-07-fighter-jet-45m-radar-trick s-v51-08-andrew-node-thrax-prerequisite"
+            job_id: "s-v51-04-silenced-nipper-spy-ship"
           - shard: s4
-            jobs: "s-v51-09-arthur-morgan-yard-sale-rule s-v51-10-lummox-free-mountain-heli"
+            job_id: "s-v51-05-red-tracker-icon-fix"
           - shard: s5
-            jobs: "s-v51-11-ferruccio-tucci-luxury-fit s-v51-12-fountain-of-youth-dual-buff"
+            job_id: "s-v51-06-snap-gun-contextual-truth"
+          - shard: s6
+            job_id: "s-v51-07-fighter-jet-45m-radar-trick"
+          - shard: s7
+            job_id: "s-v51-08-andrew-node-thrax-prerequisite"
+          - shard: s8
+            job_id: "s-v51-09-arthur-morgan-yard-sale-rule"
+          - shard: s9
+            job_id: "s-v51-10-lummox-free-mountain-heli"
+          - shard: s10
+            job_id: "s-v51-11-ferruccio-tucci-luxury-fit"
+          - shard: s11
+            job_id: "s-v51-12-fountain-of-youth-dual-buff"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,12 +57,10 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
           pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu torch transformers numpy pillow
           cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
-      - name: Render Assigned 2 Format v5.1 Shorts (1080x1920 @ 60 FPS)
+      - name: Render Assigned Format v5.1 Short (1080x1920 @ 60 FPS)
         run: |
-          for JID in ${{ matrix.jobs }}; do
-            echo "=== RENDERING $JID ==="
-            python3 -u scripts/cloud/gha_runner_v5.py --jobs-dir video-v4/jobs/shorts-search-v51-12 --only-job "$JID"
-          done
+          echo "=== RENDERING ${{ matrix.job_id }} ==="
+          python3 -u scripts/cloud/gha_runner_v5.py --jobs-dir video-v4/jobs/shorts-search-v51-12 --job-id "${{ matrix.job_id }}"
       - uses: actions/upload-artifact@v4
         with:
           name: shorts-v51-${{ matrix.shard }}
