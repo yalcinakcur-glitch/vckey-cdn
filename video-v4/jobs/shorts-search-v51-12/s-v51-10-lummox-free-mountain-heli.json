@@ -1,0 +1,266 @@
+{
+  "jobId": "s-v51-10-lummox-free-mountain-heli",
+  "outputFile": "10-lummox-free-mountain-heli.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Need a helicopter in northern Leonida with zero police stars right in Chapter Two? Head straight up to the unguarded West Lummox mountain helipad near Mount Kalaga — climb right in and lift off cleanly with zero wanted heat! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 18.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-10-lummox-free-mountain-heli",
+      "label": "WEST LUMMOX HELIPAD",
+      "u": 2046.0,
+      "v": 3190.0,
+      "badge": "CH. 2+ • 0 WANTED STARS"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Need a helicopter in northern Leonida with",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=d3_ikDibbZw",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 179.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.06
+        }
+      ],
+      "videoCrop": {
+        "top": 0.12,
+        "bottom": 0.72,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Head straight up to the unguarded West",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=d3_ikDibbZw",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 306.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.12,
+        "bottom": 0.72,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.15,
+        "label": "0-STAR FREE CHOPPER",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "WEST LUMMOX PAD",
+        "lines": [
+          "NORTHERN LEONIDA",
+          "0 WANTED STARS",
+          "GPS: 2046, 3190"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-10-lummox-free-mountain-heli",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2046&y=3190&z=16.7&pitch=60&bearing=20&flyFrom=2046,3190,13.8,18,-15&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          2016.5,
+          3151.5
+        ],
+        [
+          2030.0,
+          3166.25
+        ],
+        [
+          2029.75,
+          3173.75
+        ],
+        [
+          2025.5,
+          3184.0
+        ],
+        [
+          2025.5,
+          3200.0
+        ],
+        [
+          2033.25,
+          3192.75
+        ],
+        [
+          2038.25,
+          3192.0
+        ],
+        [
+          2040.25,
+          3190.75
+        ],
+        [
+          2042.25,
+          3190.75
+        ],
+        [
+          2046.5,
+          3192.75
+        ],
+        [
+          2046.0,
+          3190.0
+        ],
+        [
+          2046,
+          3190
+        ]
+      ],
+      "routeColor": "#34D399",
+      "mapLabelPill": "MOUNT KALAGA / LUMMOX • GPS 2046, 3190",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2046&y=3190&z=14.8&pitch=56&bearing=20&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "FREE KALAGA SPAWN!",
+      "unlockedSubtitle": "CH. 2+ • 0 WANTED STARS",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "0-STAR MOUNTAIN HELI",
+      "line2": "FREE KALAGA SPAWN!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0 WANTED STARS",
+      "pillTone": "reward",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "0-STAR MOUNTAIN HELI",
+      "line2": "FREE KALAGA SPAWN!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0 WANTED STARS",
+      "pillTone": "reward",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "0-STAR MOUNTAIN HELI",
+      "line2": "FREE KALAGA SPAWN!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0 WANTED STARS",
+      "pillTone": "reward",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0 WANTED STARS",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#34D399",
+    "headlineLine1": "0-STAR MOUNTAIN HELI",
+    "headlineLine2": "FREE KALAGA SPAWN!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

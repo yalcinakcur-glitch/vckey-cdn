@@ -1,4 +1,4 @@
-name: ViceCityKey 4x8 Style A Community Carousels (32 Lossless PNGs)
+name: ViceCityKey 12 Format v5.1 Shorts (6 Parallel Shards @ 60 FPS)
 
 on:
   push:
@@ -7,11 +7,28 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
-  render-carousels-4x8:
+  render-shorts-shard:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: s0
+            jobs: "s-v51-01-casa-guardia-3of4-fix s-v51-02-richardson-jewelry-0star"
+          - shard: s1
+            jobs: "s-v51-03-victoria-lee-capri-heist s-v51-04-silenced-nipper-spy-ship"
+          - shard: s2
+            jobs: "s-v51-05-red-tracker-icon-fix s-v51-06-snap-gun-contextual-truth"
+          - shard: s3
+            jobs: "s-v51-07-fighter-jet-45m-radar-trick s-v51-08-andrew-node-thrax-prerequisite"
+          - shard: s4
+            jobs: "s-v51-09-arthur-morgan-yard-sale-rule s-v51-10-lummox-free-mountain-heli"
+          - shard: s5
+            jobs: "s-v51-11-ferruccio-tucci-luxury-fit s-v51-12-fountain-of-youth-dual-buff"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,25 +39,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install Playwright Chromium, Pillow & Fonts
+      - name: Install FFmpeg + Whisper CPU + Remotion & Playwright Chromium
         run: |
-          npm init -y >/dev/null 2>&1
-          npm install --no-audit --no-fund playwright@1.49.1
-          npx playwright install --with-deps chromium
-          pip install --quiet pillow numpy
-          mkdir -p fonts
-          curl -fsSL "https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf" -o fonts/Anton-Regular.ttf
-          curl -fsSL "https://github.com/rsms/inter/raw/main/docs/font-files/Inter-Bold.otf" -o fonts/Inter-Bold.ttf || cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf fonts/Inter-Bold.ttf
-      - name: Trace 32 Street-Locked Neon Routes
-        run: python3 -u compute_street_routes.py
-      - name: Capture 32 Live 16K 3D Clean-Feed Maps (Playwright WebGL2)
-        run: node record_stil_a_maps.mjs
-      - name: Composite 32 Lossless 1080x1080 Style A PNGs
-        run: python3 -u cloud_stil_a_render.py
+          sudo apt-get update -y && sudo apt-get install -y --no-install-recommends ffmpeg
+          pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu torch transformers numpy pillow
+          cd video-v4 && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Render Assigned 2 Format v5.1 Shorts (1080x1920 @ 60 FPS)
+        run: |
+          for JID in ${{ matrix.jobs }}; do
+            echo "=== RENDERING $JID ==="
+            python3 -u scripts/cloud/gha_runner_v5.py --jobs-dir video-v4/jobs/shorts-search-v51-12 --only-job "$JID"
+          done
       - uses: actions/upload-artifact@v4
         with:
-          name: vckey-carousels-4x8-v51
-          path: |
-            out-posts/**/*.png
-            posts_manifest.json
+          name: shorts-v51-${{ matrix.shard }}
+          path: /tmp/v5_out/
+          if-no-files-found: error
           retention-days: 7

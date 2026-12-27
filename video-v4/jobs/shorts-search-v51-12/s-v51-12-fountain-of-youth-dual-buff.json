@@ -1,0 +1,217 @@
+{
+  "jobId": "s-v51-12-fountain-of-youth-dual-buff",
+  "outputFile": "12-fountain-of-youth-dual-buff.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Before starting hard Chapter Two heists in GTA Six, drink from this hidden Capri courtyard basin. Boost Health, Stamina, and Focus permanently on Jason, then switch right on-site to Lucia so both heroes claim the free upgrade! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 36.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-12-fountain-of-youth-dual-buff",
+      "label": "FOUNTAIN OF YOUTH • CAPRI",
+      "u": 1506.0,
+      "v": 1866.0,
+      "badge": "DO IN EARLY CH. 2 • BOTH HEROES"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Before starting hard Chapter Two heists in",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=DaUfbtuI-5Q",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 14.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.05
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Boost Health, Stamina, and Focus permanently on",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=DaUfbtuI-5Q",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 24.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.14,
+        "label": "DRINK -> SWAP HERO!",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "DUAL STAT BUFF",
+        "lines": [
+          "CAPRI (1506, 1866)",
+          "+HEALTH +STAMINA +FOCUS",
+          "SWAP JASON <-> LUCIA!"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-12-fountain-of-youth-dual-buff",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1506&y=1866&z=16.8&pitch=60&bearing=40&flyFrom=1506,1866,13.9,18,5&dur=1.0&orbit=10",
+      "routeWaypoints": [],
+      "routeColor": "#34D399",
+      "mapLabelPill": "CAPRI COURTYARD • GPS 1506, 1866",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1506&y=1866&z=15.0&pitch=56&bearing=40&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "FOUNTAIN OF YOUTH!",
+      "unlockedSubtitle": "DO IN EARLY CH. 2 • BOTH HEROES",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "FREE STAT UPGRADE!",
+      "line2": "FOUNTAIN OF YOUTH!",
+      "tone": "reward",
+      "pillText": "DO IN EARLY CH. 2 • BOTH HEROES",
+      "pillTone": "reward",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "FREE STAT UPGRADE!",
+      "line2": "FOUNTAIN OF YOUTH!",
+      "tone": "reward",
+      "pillText": "DO IN EARLY CH. 2 • BOTH HEROES",
+      "pillTone": "reward",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "FREE STAT UPGRADE!",
+      "line2": "FOUNTAIN OF YOUTH!",
+      "tone": "reward",
+      "pillText": "DO IN EARLY CH. 2 • BOTH HEROES",
+      "pillTone": "reward",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "DO IN EARLY CH. 2 • BOTH HEROES",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#34D399",
+    "headlineLine1": "FREE STAT UPGRADE!",
+    "headlineLine2": "FOUNTAIN OF YOUTH!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

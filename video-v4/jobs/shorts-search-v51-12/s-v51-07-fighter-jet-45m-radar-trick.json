@@ -1,0 +1,262 @@
+{
+  "jobId": "s-v51-07-fighter-jet-45m-radar-trick",
+  "outputFile": "07-fighter-jet-45m-radar-trick.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Pulling straight up in GTA Six's Fighter Jet gets you shot down instantly — do this instead. Drive inside Mile Zero's gate onto the fighter apron, board the jet, and skim below forty-five meters over ocean waves until SAM locks break! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 63.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-07-fighter-jet-45m-radar-trick",
+      "label": "MILE ZERO • FIGHTER APRON",
+      "u": 1575.0,
+      "v": 790.0,
+      "badge": "CH. 2+ • BREACH MILE ZERO APRON"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Pulling straight up in GTA Six's Fighter",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=KtpzYnPhAHM",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 24.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.05
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#FB7185"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Drive inside Mile Zero's gate onto the",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=KtpzYnPhAHM",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 58.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.52,
+        "r": 0.15,
+        "label": "SKIM BELOW 45M WAVES!",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "MILE ZERO SAM RULE",
+        "lines": [
+          "1. SUV GATE BREACH",
+          "2. BOARD APRON JET",
+          "3. STAY UNDER 45M!"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#FB7185"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-07-fighter-jet-45m-radar-trick",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1575&y=790&z=16.6&pitch=60&bearing=-40&flyFrom=1575,790,13.8,18,-75&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          1575.0,
+          735.0
+        ],
+        [
+          1570.5,
+          739.5
+        ],
+        [
+          1568.75,
+          743.0
+        ],
+        [
+          1568.75,
+          752.0
+        ],
+        [
+          1571.0,
+          757.0
+        ],
+        [
+          1579.75,
+          767.25
+        ],
+        [
+          1582.5,
+          773.75
+        ],
+        [
+          1581.75,
+          787.5
+        ],
+        [
+          1579.25,
+          790.0
+        ],
+        [
+          1575.0,
+          790.0
+        ],
+        [
+          1575,
+          790
+        ]
+      ],
+      "routeColor": "#FB7185",
+      "mapLabelPill": "MILE ZERO AIR STATION • GPS 1575, 790",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FB7185"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1575&y=790&z=14.8&pitch=56&bearing=-40&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "FLY BELOW 45M RADAR!",
+      "unlockedSubtitle": "CH. 2+ • BREACH MILE ZERO APRON",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "STEAL THE FIGHTER JET",
+      "line2": "FLY BELOW 45M RADAR!",
+      "tone": "warning",
+      "pillText": "CH. 2+ • BREACH MILE ZERO APRON",
+      "pillTone": "warning",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "STEAL THE FIGHTER JET",
+      "line2": "FLY BELOW 45M RADAR!",
+      "tone": "warning",
+      "pillText": "CH. 2+ • BREACH MILE ZERO APRON",
+      "pillTone": "warning",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "STEAL THE FIGHTER JET",
+      "line2": "FLY BELOW 45M RADAR!",
+      "tone": "warning",
+      "pillText": "CH. 2+ • BREACH MILE ZERO APRON",
+      "pillTone": "warning",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • BREACH MILE ZERO APRON",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#FB7185",
+    "headlineLine1": "STEAL THE FIGHTER JET",
+    "headlineLine2": "FLY BELOW 45M RADAR!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

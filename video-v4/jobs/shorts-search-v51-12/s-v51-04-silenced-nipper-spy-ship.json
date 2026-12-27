@@ -1,0 +1,217 @@
+{
+  "jobId": "s-v51-04-silenced-nipper-spy-ship",
+  "outputFile": "04-silenced-nipper-spy-ship.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Never buy a suppressor in Chapter Two — grab this secret spy ship silenced pistol free! Boat south to Permit Keys, board the derelict spy vessel off the reef, and loot the factory-suppressed Assassin Nipper thirty-eight inside! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 36.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-04-silenced-nipper-spy-ship",
+      "label": "SPY SHIP • NIPPER .38",
+      "u": 1720.0,
+      "v": 756.0,
+      "badge": "CH. 2+ • $0 STEALTH WEAPON"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Never buy a suppressor in Chapter Two",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=nx6Ux-PcHQA",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 38.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.08
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Boat south to Permit Keys, board the",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=nx6Ux-PcHQA",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 50.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.52,
+        "r": 0.14,
+        "label": "ASSASSIN NIPPER .38",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "$0 STEALTH PISTOL",
+        "lines": [
+          "1. PERMIT KEYS REEF",
+          "2. BOARD SPY VESSEL",
+          "3. ASSASSIN NIPPER .38"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-04-silenced-nipper-spy-ship",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1720&y=756&z=16.7&pitch=60&bearing=25&flyFrom=1720,756,13.9,18,-10&dur=1.0&orbit=10",
+      "routeWaypoints": [],
+      "routeColor": "#FFD60A",
+      "mapLabelPill": "PERMIT KEYS • GPS 1720, 756",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1720&y=756&z=14.9&pitch=56&bearing=25&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "HIDDEN SPY VESSEL!",
+      "unlockedSubtitle": "CH. 2+ • $0 STEALTH WEAPON",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "FREE SILENCED PISTOL",
+      "line2": "HIDDEN SPY VESSEL!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • $0 STEALTH WEAPON",
+      "pillTone": "hook",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "FREE SILENCED PISTOL",
+      "line2": "HIDDEN SPY VESSEL!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • $0 STEALTH WEAPON",
+      "pillTone": "hook",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "FREE SILENCED PISTOL",
+      "line2": "HIDDEN SPY VESSEL!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • $0 STEALTH WEAPON",
+      "pillTone": "hook",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • $0 STEALTH WEAPON",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#FFD60A",
+    "headlineLine1": "FREE SILENCED PISTOL",
+    "headlineLine2": "HIDDEN SPY VESSEL!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

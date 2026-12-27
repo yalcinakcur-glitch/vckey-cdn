@@ -1,0 +1,262 @@
+{
+  "jobId": "s-v51-09-arthur-morgan-yard-sale-rule",
+  "outputFile": "09-arthur-morgan-yard-sale-rule.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Went to Orchard Avenue for Arthur Morgan's hat and found an empty yard? Here is why. Visit in Chapter Two daytime while yard-sale balloons hang outside — sleep to reset if missing, then buy the Genuine Cowboy Hat off the guitar case! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 9.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-09-arthur-morgan-yard-sale-rule",
+      "label": "ORCHARD AVE • ARTHUR HAT",
+      "u": 1558.0,
+      "v": 2369.0,
+      "badge": "CH. 2+ • DAYTIME YARD SALE ONLY"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Went to Orchard Avenue for Arthur Morgan's",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=SLNVFbUyIf8",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 24.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.04
+        }
+      ],
+      "videoCrop": {
+        "top": 0.08,
+        "bottom": 0.68,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.44
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Visit in Chapter Two daytime while yard-sale",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=SLNVFbUyIf8",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 71.5,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.08,
+        "bottom": 0.68,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.44
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.44,
+        "r": 0.14,
+        "label": "GENUINE COWBOY HAT",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "YARD SALE RULE",
+        "lines": [
+          "CH. 2+ DAYTIME ONLY!",
+          "LOOK FOR BALLOONS",
+          "BUY OFF GUITAR CASE"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-09-arthur-morgan-yard-sale-rule",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1558&y=2369&z=16.8&pitch=60&bearing=-15&flyFrom=1558,2369,13.9,18,-50&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          1594.5,
+          2328.0
+        ],
+        [
+          1594.0,
+          2330.75
+        ],
+        [
+          1579.75,
+          2330.75
+        ],
+        [
+          1572.5,
+          2335.5
+        ],
+        [
+          1572.5,
+          2344.25
+        ],
+        [
+          1570.5,
+          2346.0
+        ],
+        [
+          1563.75,
+          2348.0
+        ],
+        [
+          1554.75,
+          2356.0
+        ],
+        [
+          1554.75,
+          2363.75
+        ],
+        [
+          1556.25,
+          2369.75
+        ],
+        [
+          1558,
+          2369
+        ]
+      ],
+      "routeColor": "#FFD60A",
+      "mapLabelPill": "ORCHARD AVENUE • GPS 1558, 2369",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1558&y=2369&z=15.0&pitch=56&bearing=-15&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "YARD SALE SPAWN RULE!",
+      "unlockedSubtitle": "CH. 2+ • DAYTIME YARD SALE ONLY",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "ARTHUR MORGAN'S HAT",
+      "line2": "YARD SALE SPAWN RULE!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • DAYTIME YARD SALE ONLY",
+      "pillTone": "hook",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "ARTHUR MORGAN'S HAT",
+      "line2": "YARD SALE SPAWN RULE!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • DAYTIME YARD SALE ONLY",
+      "pillTone": "hook",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "ARTHUR MORGAN'S HAT",
+      "line2": "YARD SALE SPAWN RULE!",
+      "tone": "hook",
+      "pillText": "CH. 2+ • DAYTIME YARD SALE ONLY",
+      "pillTone": "hook",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • DAYTIME YARD SALE ONLY",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#FFD60A",
+    "headlineLine1": "ARTHUR MORGAN'S HAT",
+    "headlineLine2": "YARD SALE SPAWN RULE!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

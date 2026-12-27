@@ -1,0 +1,258 @@
+{
+  "jobId": "s-v51-01-casa-guardia-3of4-fix",
+  "outputFile": "01-casa-guardia-3of4-fix.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Opened Casa Guardia's safe in GTA Six, yet your tracker stays stuck at three of four? After dialing keypad one-nine-six-five in Chapter Two, grab the loose cash and watch box on the adjacent side desk to trigger four of four! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 9.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-01-casa-guardia-3of4-fix",
+      "label": "CASA GUARDIA • 1965 (4/4)",
+      "u": 2456.0,
+      "v": 1940.0,
+      "badge": "CH. 2+ FREE-ROAM • NO KEY CLONER"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Opened Casa Guardia's safe in GTA Six,",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=gP3btRn1rNU",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 37.5,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.05
+        }
+      ],
+      "videoCrop": {
+        "top": 0.08,
+        "bottom": 0.84,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.06,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "After dialing keypad one-nine-six-five in Chapter Two,",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=ILEMiNCCfiY",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 93.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.22,
+        "bottom": 0.86,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.05,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.54,
+        "cy": 0.42,
+        "r": 0.14,
+        "label": "SIDE-DESK LOOT (4/4)",
+        "delaySec": 1.6,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "CASA GUARDIA 4/4",
+        "lines": [
+          "1. SAFE CODE: 1965",
+          "2. CHECK SIDE DESK!",
+          "3. LOOSE CASH & WATCH"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-01-casa-guardia-3of4-fix",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2456&y=1940&z=16.8&pitch=60&bearing=20&flyFrom=2456,1940,13.9,18,-15&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          2466.25,
+          1886.0
+        ],
+        [
+          2465.25,
+          1900.75
+        ],
+        [
+          2463.75,
+          1905.0
+        ],
+        [
+          2461.75,
+          1907.0
+        ],
+        [
+          2461.75,
+          1910.0
+        ],
+        [
+          2459.75,
+          1914.0
+        ],
+        [
+          2456.0,
+          1933.5
+        ],
+        [
+          2454.5,
+          1935.25
+        ],
+        [
+          2454.5,
+          1938.75
+        ],
+        [
+          2456,
+          1940
+        ]
+      ],
+      "routeColor": "#38EFFF",
+      "mapLabelPill": "LITTLE CUBA • GPS 2456, 1940",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2456&y=1940&z=15.0&pitch=56&bearing=20&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "CASA GUARDIA 1965 FIX!",
+      "unlockedSubtitle": "CH. 2+ FREE-ROAM • NO KEY CLONER",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "STUCK AT 3/4 LOOT?",
+      "line2": "CASA GUARDIA 1965 FIX!",
+      "tone": "clue",
+      "pillText": "CH. 2+ FREE-ROAM • NO KEY CLONER",
+      "pillTone": "clue",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "STUCK AT 3/4 LOOT?",
+      "line2": "CASA GUARDIA 1965 FIX!",
+      "tone": "clue",
+      "pillText": "CH. 2+ FREE-ROAM • NO KEY CLONER",
+      "pillTone": "clue",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "STUCK AT 3/4 LOOT?",
+      "line2": "CASA GUARDIA 1965 FIX!",
+      "tone": "clue",
+      "pillText": "CH. 2+ FREE-ROAM • NO KEY CLONER",
+      "pillTone": "clue",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ FREE-ROAM • NO KEY CLONER",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 2.25,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 2.1,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#38EFFF",
+    "headlineLine1": "STUCK AT 3/4 LOOT?",
+    "headlineLine2": "CASA GUARDIA 1965 FIX!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

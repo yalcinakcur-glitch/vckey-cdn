@@ -1,0 +1,250 @@
+{
+  "jobId": "s-v51-03-victoria-lee-capri-heist",
+  "outputFile": "03-victoria-lee-capri-heist.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Most GTA Six players walk right past Capri's richest zero-star luxury jewelry safe. Stage your car in the rear Capri service alley, control staff non-lethally, dial safe code six-five-five-eight, and pull your mask off one block out! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 27.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-03-victoria-lee-capri-heist",
+      "label": "VICTORIA LEE • CODE 6558",
+      "u": 1502.0,
+      "v": 1916.0,
+      "badge": "CH. 2+ • 0-STAR ESCAPE"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Most GTA Six players walk right past",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=yoyFP8mHqP0",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 15.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.15
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Stage your car in the rear Capri",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=yoyFP8mHqP0",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 59.5,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.56,
+        "cy": 0.48,
+        "r": 0.14,
+        "label": "CAPRI SAFE 6558",
+        "delaySec": 1.5,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "VICTORIA LEE CAPRI",
+        "lines": [
+          "1. REAR SERVICE ALLEY",
+          "2. OFFICE SAFE: 6558",
+          "3. UNMASK 1 BLOCK OUT"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-03-victoria-lee-capri-heist",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1502&y=1916&z=16.8&pitch=60&bearing=35&flyFrom=1502,1916,13.9,18,0&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          1507.0,
+          1861.25
+        ],
+        [
+          1497.25,
+          1870.25
+        ],
+        [
+          1497.25,
+          1878.5
+        ],
+        [
+          1494.75,
+          1896.25
+        ],
+        [
+          1494.75,
+          1907.25
+        ],
+        [
+          1499.75,
+          1913.0
+        ],
+        [
+          1499.75,
+          1915.25
+        ],
+        [
+          1502,
+          1916
+        ]
+      ],
+      "routeColor": "#34D399",
+      "mapLabelPill": "CAPRI • GPS 1502, 1916",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1502&y=1916&z=15.0&pitch=56&bearing=35&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "JEWELRY SAFE: 6558",
+      "unlockedSubtitle": "CH. 2+ • 0-STAR ESCAPE",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "SECRET CAPRI VAULT",
+      "line2": "JEWELRY SAFE: 6558",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0-STAR ESCAPE",
+      "pillTone": "reward",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "SECRET CAPRI VAULT",
+      "line2": "JEWELRY SAFE: 6558",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0-STAR ESCAPE",
+      "pillTone": "reward",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "SECRET CAPRI VAULT",
+      "line2": "JEWELRY SAFE: 6558",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0-STAR ESCAPE",
+      "pillTone": "reward",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2+ • 0-STAR ESCAPE",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 2.15,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 2.0,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#34D399",
+    "headlineLine1": "SECRET CAPRI VAULT",
+    "headlineLine2": "JEWELRY SAFE: 6558",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

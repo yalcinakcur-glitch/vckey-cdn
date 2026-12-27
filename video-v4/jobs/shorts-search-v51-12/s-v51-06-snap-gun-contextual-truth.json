@@ -1,0 +1,217 @@
+{
+  "jobId": "s-v51-06-snap-gun-contextual-truth",
+  "outputFile": "06-snap-gun-contextual-truth.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Stop looking for the Snap Gun in your GTA Six weapon wheel — that's not how it works. Walk directly up to the locked driver door on Moses' Annis ninety-five Hellion for the automatic contextual prompt — zero Key Cloner needed in Chapter Two! Pin it on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 54.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-06-snap-gun-contextual-truth",
+      "label": "MOSES' ANNIS '95 HELLION",
+      "u": 1562.0,
+      "v": 2353.0,
+      "badge": "CH. 2 MECHANIC • CONTEXTUAL PROMPT"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Stop looking for the Snap Gun in",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=OrCQNxIeFrY",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 74.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Walk directly up to the locked driver",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 12.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.05
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.48,
+        "cy": 0.54,
+        "r": 0.14,
+        "label": "DOOR PROMPT ONLY!",
+        "delaySec": 1.1,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "SNAP GUN TRUTH",
+        "lines": [
+          "NOT IN WEAPON WHEEL!",
+          "STAND BY LOCKED DOOR",
+          "WORKS CH. 2 MOSES CARS"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin it on our sixteen-K three-D map",
+      "activePinId": "pin-s-v51-06-snap-gun-contextual-truth",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1562&y=2353&z=16.7&pitch=60&bearing=15&flyFrom=1562,2353,13.9,18,-20&dur=1.0&orbit=10",
+      "routeWaypoints": [],
+      "routeColor": "#FFD60A",
+      "mapLabelPill": "PORT GELLHORN • GPS 1562, 2353",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=1562&y=2353&z=15.0&pitch=56&bearing=15&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "DON'T CHECK WEAPON WHEEL!",
+      "unlockedSubtitle": "CH. 2 MECHANIC • CONTEXTUAL PROMPT",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "SNAP GUN NOT WORKING?",
+      "line2": "DON'T CHECK WEAPON WHEEL!",
+      "tone": "hook",
+      "pillText": "CH. 2 MECHANIC • CONTEXTUAL PROMPT",
+      "pillTone": "hook",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "SNAP GUN NOT WORKING?",
+      "line2": "DON'T CHECK WEAPON WHEEL!",
+      "tone": "hook",
+      "pillText": "CH. 2 MECHANIC • CONTEXTUAL PROMPT",
+      "pillTone": "hook",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "SNAP GUN NOT WORKING?",
+      "line2": "DON'T CHECK WEAPON WHEEL!",
+      "tone": "hook",
+      "pillText": "CH. 2 MECHANIC • CONTEXTUAL PROMPT",
+      "pillTone": "hook",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "CH. 2 MECHANIC • CONTEXTUAL PROMPT",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.75,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.6,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#FFD60A",
+    "headlineLine1": "SNAP GUN NOT WORKING?",
+    "headlineLine2": "DON'T CHECK WEAPON WHEEL!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

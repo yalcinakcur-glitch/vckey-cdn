@@ -1,0 +1,254 @@
+{
+  "jobId": "s-v51-08-andrew-node-thrax-prerequisite",
+  "outputFile": "08-andrew-node-thrax-prerequisite.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Typing eight-five-five-four-zero-one-three won't unlock Andrew Node's Starfish Island Thrax yet. First scan ten blue NoFlushers toilet tags on Vice Beach via WAiNK so Cal texts the unlock! Pin every tag on our sixteen-K three-D map on ViceCityKey dot com. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 0.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-08-andrew-node-thrax-prerequisite",
+      "label": "ANDREW NODE'S THRAX • 8554013",
+      "u": 2772.0,
+      "v": 1948.0,
+      "badge": "10/15 #NOFLUSHERS TAGS REQUIRED"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Typing eight-five-five-four-zero-one-three won't unlock Andrew Node's Starfish",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=KdG_CrR1sLA",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 22.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.06
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "First scan ten blue NoFlushers toilet tags",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=KdG_CrR1sLA",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 194.5,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.15,
+        "label": "KEYPAD 8554013 THRAX",
+        "delaySec": 1.3,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "8554013 UNLOCK",
+        "lines": [
+          "1. SCAN 10/15 TAGS",
+          "2. WAIT FOR CAL TEXT",
+          "3. DIAL 8554013 -> FREE"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Pin every tag on our sixteen-K three-D",
+      "activePinId": "pin-s-v51-08-andrew-node-thrax-prerequisite",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2772&y=1948&z=16.8&pitch=60&bearing=30&flyFrom=2772,1948,13.9,18,-5&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          2758.25,
+          1894.75
+        ],
+        [
+          2756.75,
+          1896.25
+        ],
+        [
+          2755.5,
+          1912.0
+        ],
+        [
+          2755.5,
+          1941.0
+        ],
+        [
+          2760.0,
+          1946.0
+        ],
+        [
+          2764.5,
+          1949.0
+        ],
+        [
+          2767.0,
+          1949.0
+        ],
+        [
+          2769.0,
+          1946.5
+        ],
+        [
+          2772,
+          1948
+        ]
+      ],
+      "routeColor": "#38EFFF",
+      "mapLabelPill": "STARFISH ISLAND • GPS 2772, 1948",
+      "wipeFromPrev": true,
+      "wipeAccent": "#38EFFF"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2772&y=1948&z=15.0&pitch=56&bearing=30&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "SCAN 10 WAiNK TAGS FIRST!",
+      "unlockedSubtitle": "10/15 #NOFLUSHERS TAGS REQUIRED",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "KEYPAD 8554013 LOCKED?",
+      "line2": "SCAN 10 WAiNK TAGS FIRST!",
+      "tone": "clue",
+      "pillText": "10/15 #NOFLUSHERS TAGS REQUIRED",
+      "pillTone": "clue",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "KEYPAD 8554013 LOCKED?",
+      "line2": "SCAN 10 WAiNK TAGS FIRST!",
+      "tone": "clue",
+      "pillText": "10/15 #NOFLUSHERS TAGS REQUIRED",
+      "pillTone": "clue",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "KEYPAD 8554013 LOCKED?",
+      "line2": "SCAN 10 WAiNK TAGS FIRST!",
+      "tone": "clue",
+      "pillText": "10/15 #NOFLUSHERS TAGS REQUIRED",
+      "pillTone": "clue",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "10/15 #NOFLUSHERS TAGS REQUIRED",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.9500000000000002,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.8,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#38EFFF",
+    "headlineLine1": "KEYPAD 8554013 LOCKED?",
+    "headlineLine2": "SCAN 10 WAiNK TAGS FIRST!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}

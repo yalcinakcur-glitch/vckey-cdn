@@ -1,0 +1,250 @@
+{
+  "jobId": "s-v51-11-ferruccio-tucci-luxury-fit",
+  "outputFile": "11-ferruccio-tucci-luxury-fit.mp4",
+  "enableAnalogGlitchFx": false,
+  "brandBadge": {
+    "persistentDomainText": "VICECITYKEY.COM"
+  },
+  "tts": {
+    "voice": "Orus",
+    "actingPrompt": "",
+    "fullScript": "Hunting GTA Six's rarest designer suits and dresses on Ocean Beach? Hit the verified Ferruccio Tucci boutique for Jason and Lucia, then preview thirty-nine hundred outfits on our sixteen-K three-D map at ViceCityKey dot com slash fits. Plot every store pin live. Subscribe, save, and share — visit ViceCityKey dot com!",
+    "captionDisplayReplacements": {
+      "ViceCityKey dot com slash fits": "VICECITYKEY.COM/EN/FITS",
+      "ViceCityKey dot com": "VICECITYKEY.COM",
+      "sixteen-K three-D": "16K 3D",
+      "three-D": "3D",
+      "one-hundred-percent": "100%",
+      "GTA Six": "GTA 6",
+      "Chapter Two": "CH. 2",
+      "Chapter Three": "CH. 3",
+      "one-nine-six-five": "1965",
+      "six-eight-one-five": "6815",
+      "six-five-five-eight": "6558",
+      "eight-five-five-four-zero-one-three": "8554013",
+      "thirty-eight": ".38",
+      "ninety-five": "'95",
+      "forty-five": "45",
+      "three of four": "3/4",
+      "four of four": "4/4",
+      "three thousand nine hundred": "3,900+",
+      "thirty-nine hundred": "3,900+",
+      "NoFlushers": "#NoFlushers"
+    }
+  },
+  "audio": {
+    "bgmStartOffsetSec": 27.0
+  },
+  "pins": [
+    {
+      "id": "pin-s-v51-11-ferruccio-tucci-luxury-fit",
+      "label": "FERRUCCIO TUCCI • FITS",
+      "u": 2956.0,
+      "v": 1993.0,
+      "badge": "OCEAN BEACH • LUCIA & JASON"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s00-hook",
+      "mode": "gameplay",
+      "anchorText": "Hunting GTA Six's rarest designer suits and",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=5pP4jhrgJZ4",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 35.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.08
+        }
+      ],
+      "videoCrop": {
+        "top": 0.05,
+        "bottom": 0.9,
+        "left": 0.14,
+        "right": 0.86,
+        "zoom": 1.08,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "wipeFromPrev": false,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s01-clue-reveal",
+      "mode": "gameplay",
+      "anchorText": "Hit the verified Ferruccio Tucci boutique for",
+      "sourceVideoUrl": "https://www.youtube.com/watch?v=5pP4jhrgJZ4",
+      "fallbackVideoUrl": "https://www.youtube.com/watch?v=ccywZF_WQQ8",
+      "clipStartSec": 76.0,
+      "speedRamp": [
+        {
+          "phase": "realtime",
+          "share": 1.0,
+          "speed": 1.0
+        }
+      ],
+      "videoCrop": {
+        "top": 0.06,
+        "bottom": 0.88,
+        "left": 0.22,
+        "right": 0.9,
+        "zoom": 1.06,
+        "focusX": 0.52,
+        "focusY": 0.48
+      },
+      "clueCircle": {
+        "cx": 0.52,
+        "cy": 0.46,
+        "r": 0.15,
+        "label": "FERRUCCIO TUCCI FITS",
+        "delaySec": 1.2,
+        "holdSec": 1.5
+      },
+      "postIt": {
+        "heading": "FERRUCCIO TUCCI",
+        "lines": [
+          "OCEAN BEACH (2956, 1993)",
+          "LUXURY SUITS & DRESSES",
+          "3,900+ FITS ONLINE!"
+        ],
+        "side": "left",
+        "vertical": "lower",
+        "delaySec": 0.6
+      },
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s02-map3d-dive",
+      "mode": "map3d",
+      "anchorText": "Plot every store pin live.",
+      "activePinId": "pin-s-v51-11-ferruccio-tucci-luxury-fit",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2956&y=1993&z=16.8&pitch=60&bearing=-25&flyFrom=2956,1993,13.9,18,-60&dur=1.0&orbit=10",
+      "routeWaypoints": [
+        [
+          2948.75,
+          1938.5
+        ],
+        [
+          2951.25,
+          1941.75
+        ],
+        [
+          2952.25,
+          1956.25
+        ],
+        [
+          2954.0,
+          1959.25
+        ],
+        [
+          2954.0,
+          1963.75
+        ],
+        [
+          2955.75,
+          1971.75
+        ],
+        [
+          2956.0,
+          1993.0
+        ],
+        [
+          2956,
+          1993
+        ]
+      ],
+      "routeColor": "#FFD60A",
+      "mapLabelPill": "OCEAN BEACH • GPS 2956, 1993",
+      "wipeFromPrev": true,
+      "wipeAccent": "#FFD60A"
+    },
+    {
+      "id": "s03-finale-cta",
+      "mode": "finale",
+      "anchorText": "Subscribe, save, and share — visit ViceCityKey",
+      "studioUrl": "https://vicecitykey.com/en?studio=clean&dim=3d&style=atlas&pins=0&x=2956&y=1993&z=15.0&pitch=56&bearing=-25&orbit=9",
+      "wipeFromPrev": true,
+      "wipeAccent": "#34D399",
+      "unlockedTitle": "FERRUCCIO TUCCI FITS!",
+      "unlockedSubtitle": "OCEAN BEACH • LUCIA & JASON",
+      "unlockedCta": "VICECITYKEY.COM • 16K 3D MAP",
+      "finaleCtaCard": {
+        "headline": "SUBSCRIBE + SAVE & SHARE",
+        "subline": "ALL EASTER EGG PINS & 100% COMPLETION TRACKER",
+        "domain": "VICECITYKEY.COM • 16K 3D MAP"
+      }
+    }
+  ],
+  "headers": [
+    {
+      "sceneId": "s00-hook",
+      "line1": "SECRET LUXURY BOUTIQUE",
+      "line2": "FERRUCCIO TUCCI FITS!",
+      "tone": "hook",
+      "pillText": "OCEAN BEACH • LUCIA & JASON",
+      "pillTone": "hook",
+      "startSec": 0,
+      "endSec": 6
+    },
+    {
+      "sceneId": "s01-clue-reveal",
+      "line1": "SECRET LUXURY BOUTIQUE",
+      "line2": "FERRUCCIO TUCCI FITS!",
+      "tone": "hook",
+      "pillText": "OCEAN BEACH • LUCIA & JASON",
+      "pillTone": "hook",
+      "startSec": 6,
+      "endSec": 13
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "line1": "SECRET LUXURY BOUTIQUE",
+      "line2": "FERRUCCIO TUCCI FITS!",
+      "tone": "hook",
+      "pillText": "OCEAN BEACH • LUCIA & JASON",
+      "pillTone": "hook",
+      "startSec": 13,
+      "endSec": 17
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "line1": "SUBSCRIBE • SAVE & SHARE",
+      "line2": "16K 3D MAP & TRACKER!",
+      "tone": "reward",
+      "pillText": "OCEAN BEACH • LUCIA & JASON",
+      "pillTone": "reward",
+      "startSec": 17,
+      "endSec": 22
+    }
+  ],
+  "qcStills": [
+    {
+      "sceneId": "s01-clue-reveal",
+      "offsetSec": 1.85,
+      "name": "qc_hook_clue_active.png"
+    },
+    {
+      "sceneId": "s02-map3d-dive",
+      "offsetSec": 1.65,
+      "name": "qc_map3d_dive.png"
+    },
+    {
+      "sceneId": "s03-finale-cta",
+      "offsetSec": 1.4,
+      "name": "qc_finale_cta.png"
+    }
+  ],
+  "coverMeta": {
+    "heroSceneId": "s01-clue-reveal",
+    "heroOffsetSec": 1.7,
+    "mapSceneId": "s02-map3d-dive",
+    "mapOffsetSec": 1.7,
+    "accentColor": "#FFD60A",
+    "headlineLine1": "SECRET LUXURY BOUTIQUE",
+    "headlineLine2": "FERRUCCIO TUCCI FITS!",
+    "pillText": "VICECITYKEY.COM"
+  }
+}
