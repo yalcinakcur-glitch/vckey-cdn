@@ -1,0 +1,46 @@
+name: ViceCityKey 4x8 Style A Community Carousels (32 Lossless PNGs)
+
+on:
+  push:
+    branches:
+      - render-queue
+
+permissions:
+  contents: read
+
+jobs:
+  render-carousels-4x8:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright Chromium, Pillow & Fonts
+        run: |
+          npm init -y >/dev/null 2>&1
+          npm install --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          pip install --quiet pillow numpy
+          mkdir -p fonts
+          curl -fsSL "https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf" -o fonts/Anton-Regular.ttf
+          curl -fsSL "https://github.com/rsms/inter/raw/main/docs/font-files/Inter-Bold.otf" -o fonts/Inter-Bold.ttf || cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf fonts/Inter-Bold.ttf
+      - name: Trace 32 Street-Locked Neon Routes
+        run: python3 -u compute_street_routes.py
+      - name: Capture 32 Live 16K 3D Clean-Feed Maps (Playwright WebGL2)
+        run: node record_stil_a_maps.mjs
+      - name: Composite 32 Lossless 1080x1080 Style A PNGs
+        run: python3 -u cloud_stil_a_render.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vckey-carousels-4x8-v51
+          path: |
+            out-posts/**/*.png
+            posts_manifest.json
+          retention-days: 7

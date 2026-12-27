@@ -1,0 +1,8 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "render-queue": false,
+      "renders": false
+    }
+  }
+}
