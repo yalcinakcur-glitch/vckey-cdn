@@ -134,11 +134,10 @@ export const Header2Line: React.FC<Header2LineProps> = ({ headers }) => {
           <span
             style={{
               fontFamily: FONT_MONO,
-              fontSize: cleanPill.length > 30 ? 21 : cleanPill.length > 24 ? 23.5 : 27,
+              fontSize: 27,
               fontWeight: 800,
-              letterSpacing: cleanPill.length > 28 ? 1.15 : 1.6,
+              letterSpacing: 1.6,
               lineHeight: 1,
-              whiteSpace: 'nowrap',
               color: '#FFFFFF',
               textShadow: `0 0 14px ${pillTone.glow}`,
             }}

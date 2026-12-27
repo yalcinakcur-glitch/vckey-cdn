@@ -1,4 +1,5 @@
 import React, { useMemo } from 'react';
+import { evolvePath } from '@remotion/paths';
 import {
   AbsoluteFill,
   Audio,
@@ -12,11 +13,10 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import { ensureV4FontsLoaded, FONT_CONDENSED, FONT_DISPLAY, FONT_MONO } from './lib/fonts';
+import { ensureV4FontsLoaded, FONT_BRAND, FONT_CONDENSED, FONT_DISPLAY, FONT_MONO } from './lib/fonts';
 import { clamp, stripEmojis } from './lib/safe';
 import { FormatV4Props, HeaderCue, SceneBeat, WordTiming } from './lib/schema';
-import { NEON_CYAN, NEON_EMERALD, NEON_PINK, POSTIT_YELLOW, TONE_PALETTES } from './lib/theme';
-import { ClueCircle } from './components/overlays/ClueCircle';
+import { NEON_CYAN, NEON_EMERALD, NEON_PINK, TONE_PALETTES } from './lib/theme';
 
 const W = 1920;
 const H = 1080;
@@ -25,58 +25,145 @@ const WIPE_FRAMES = 14;
 function normalizePhoneSpec(raw: SceneBeat['phoneCard']) {
   if (!raw) return null;
   const accent = raw.accentColor || raw.accent || NEON_CYAN;
-  const pinTitle = raw.pinTitle || raw.title || 'VERIFIED PIN';
+  const pinTitle = raw.pinTitle || raw.title || 'VERIFIED INTEL';
   const sub = raw.subtitle || '';
   const parts = sub.split('•').map((s) => s.trim()).filter(Boolean);
-  const regionLabel = raw.regionLabel || parts[0] || 'LEONIDA 16K 3D';
+  const regionLabel = raw.regionLabel || parts[0] || 'LEONIDA ARCHIVE';
   const coordsLabel = raw.coordsLabel || parts[1] || 'VICECITYKEY.COM';
   return {
-    appTitle: raw.appTitle || 'WAiNK • INTEL',
+    appTitle: raw.appTitle || 'CASE FILE // VERDICT',
     pinTitle,
     regionLabel,
     coordsLabel,
-    statusBadge: raw.statusBadge || '100% VERIFIED',
+    statusBadge: raw.statusBadge || 'VERIFIED',
     accentColor: accent,
-    delaySec: raw.delaySec ?? 0.35,
+    delaySec: raw.delaySec ?? 0.55,
   };
 }
 
+function buildHandDrawnLoop16x9(cx: number, cy: number, rx: number, ry: number, seed: number): string {
+  const steps = 64;
+  const totalAngle = Math.PI * 2.68;
+  const startAngle = -Math.PI * 0.58;
+  const pts: Array<[number, number]> = [];
+  for (let i = 0; i <= steps; i++) {
+    const u = i / steps;
+    const theta = startAngle + u * totalAngle;
+    const loopDrift = u > 0.72 ? (u - 0.72) * 12 : 0;
+    const wx = Math.sin(theta * 3 + seed) * (rx * 0.04) + Math.cos(theta * 5 - seed * 0.7) * (rx * 0.02);
+    const wy = Math.cos(theta * 2 + seed * 1.3) * (ry * 0.04) + Math.sin(theta * 4 + seed) * (ry * 0.02);
+    pts.push([Number((cx + (rx + loopDrift + wx) * Math.cos(theta)).toFixed(2)), Number((cy + (ry - loopDrift * 0.35 + wy) * Math.sin(theta)).toFixed(2))]);
+  }
+  let d = `M ${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length; i++) d += ` L ${pts[i][0]} ${pts[i][1]}`;
+  return d;
+}
+
+const LongClueCircle16x9: React.FC<{
+  screenX: number;
+  screenY: number;
+  endScreenX: number;
+  endScreenY: number;
+  radiusX: number;
+  radiusY: number;
+  label?: string;
+  delayFrames: number;
+  holdFrames: number;
+}> = ({ screenX, screenY, endScreenX, endScreenY, radiusX, radiusY, label, delayFrames, holdFrames }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const localFrame = frame - delayFrames;
+  const FADE_OUT = 14;
+  if (localFrame < 0 || localFrame >= holdFrames + FADE_OUT) return null;
+
+  const drawP = interpolate(localFrame, [0, 16], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+    easing: Easing.out(Easing.cubic),
+  });
+  const trackP = interpolate(localFrame, [0, holdFrames], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const cx = screenX + (endScreenX - screenX) * trackP;
+  const cy = screenY + (endScreenY - screenY) * trackP;
+  const exitP = interpolate(localFrame, [holdFrames, holdFrames + FADE_OUT], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+    easing: Easing.in(Easing.cubic),
+  });
+  const pulse = 1 + Math.sin(localFrame / 7.5) * 0.024;
+  const rx = Math.max(46, radiusX * pulse);
+  const ry = Math.max(40, radiusY * pulse);
+  const pathD = buildHandDrawnLoop16x9(cx, cy, rx, ry, 1.9);
+  const evolved = evolvePath(drawP, pathD);
+  const tagSpring = spring({ frame: Math.max(0, localFrame - 6), fps, config: { damping: 14, stiffness: 220 } });
+  const cleanLbl = label ? stripEmojis(label).toUpperCase() : '';
+  const tagY = cy + ry + 56 > H - 135 ? Math.max(175, cy - ry - 48) : cy + ry + 14;
+  const tagX = clamp(cx, 260, W - 260);
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        inset: 0,
+        opacity: 1 - exitP,
+        transform: `scale(${(1 + exitP * 0.06).toFixed(4)})`,
+        transformOrigin: `${cx}px ${cy}px`,
+        zIndex: 16,
+        pointerEvents: 'none',
+      }}
+    >
+      <svg width={W} height={H} style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
+        <path d={pathD} fill="none" stroke={NEON_PINK} strokeWidth={22} strokeLinecap="round" opacity={0.25} strokeDasharray={evolved.strokeDasharray} strokeDashoffset={evolved.strokeDashoffset} />
+        <path d={pathD} fill="none" stroke={NEON_PINK} strokeWidth={8.5} strokeLinecap="round" opacity={0.98} strokeDasharray={evolved.strokeDasharray} strokeDashoffset={evolved.strokeDashoffset} />
+        <path d={pathD} fill="none" stroke="#FFE4F1" strokeWidth={2.6} strokeLinecap="round" opacity={0.88} strokeDasharray={evolved.strokeDasharray} strokeDashoffset={evolved.strokeDashoffset} />
+      </svg>
+      {cleanLbl && localFrame >= 6 ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: tagX,
+            top: tagY,
+            transform: `translateX(-50%) scale(${tagSpring})`,
+            fontFamily: FONT_CONDENSED,
+            fontStyle: 'italic',
+            fontWeight: 700,
+            fontSize: 28,
+            letterSpacing: 1.4,
+            color: '#FFFFFF',
+            WebkitTextStroke: '6px #040710',
+            paintOrder: 'stroke fill',
+            textShadow: '0 0 20px rgba(255,46,126,0.75), 0 5px 14px rgba(0,0,0,0.95)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          <span style={{ color: NEON_PINK, marginRight: 8 }}>CLUE //</span>
+          {cleanLbl}
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
 const LongWipe: React.FC<{ accent: string; children: React.ReactNode }> = ({ accent, children }) => {
   const frame = useCurrentFrame();
-  if (frame >= WIPE_FRAMES) {
-    return <AbsoluteFill>{children}</AbsoluteFill>;
-  }
+  if (frame >= WIPE_FRAMES) return <AbsoluteFill>{children}</AbsoluteFill>;
   const p = interpolate(frame, [0, WIPE_FRAMES], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: Easing.out(Easing.cubic),
   });
   const xLead = p * 124;
-  const xTrail = Math.max(0, xLead - 18);
+  const xTrail = Math.max(0, xLead - 16);
   const clipPoly = `polygon(0% 0%, ${xLead}% 0%, ${xTrail}% 100%, 0% 100%)`;
 
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ clipPath: clipPoly, WebkitClipPath: clipPoly }}>{children}</AbsoluteFill>
       <svg width={W} height={H} style={{ position: 'absolute', inset: 0, pointerEvents: 'none', zIndex: 40 }}>
-        <line
-          x1={(xLead / 100) * W}
-          y1={0}
-          x2={(xTrail / 100) * W}
-          y2={H}
-          stroke={accent}
-          strokeWidth={18}
-          opacity={0.75}
-        />
-        <line
-          x1={(xLead / 100) * W}
-          y1={0}
-          x2={(xTrail / 100) * W}
-          y2={H}
-          stroke="#FFFFFF"
-          strokeWidth={4.5}
-          opacity={0.95}
-        />
+        <line x1={(xLead / 100) * W} y1={0} x2={(xTrail / 100) * W} y2={H} stroke={accent} strokeWidth={14} opacity={0.72} />
+        <line x1={(xLead / 100) * W} y1={0} x2={(xTrail / 100) * W} y2={H} stroke="#FFFFFF" strokeWidth={3.5} opacity={0.95} />
       </svg>
     </AbsoluteFill>
   );
@@ -88,7 +175,7 @@ interface CaptionGroup {
   endMs: number;
 }
 
-function groupLongCaptions(words: WordTiming[]): CaptionGroup[] {
+function groupDocCaptions(words: WordTiming[]): CaptionGroup[] {
   const cleaned = words
     .map((w) => ({ ...w, text: stripEmojis(w.text) }))
     .filter((w) => w.text.length > 0);
@@ -104,11 +191,17 @@ function groupLongCaptions(words: WordTiming[]): CaptionGroup[] {
   };
 
   for (const w of cleaned) {
+    if (w.text.length >= 20) {
+      flush();
+      bucket.push(w);
+      flush();
+      continue;
+    }
     const prev = bucket[bucket.length - 1];
     const gap = prev ? w.startMs - prev.endMs : 0;
     const nextChars = chars + (bucket.length ? 1 : 0) + w.text.length;
     const endSent = prev ? /[.!?]$/.test(prev.text) : false;
-    if (bucket.length >= 6 || (bucket.length >= 2 && (nextChars > 38 || gap > 380 || endSent))) {
+    if (bucket.length >= 6 || (bucket.length >= 2 && (nextChars > 40 || gap > 380 || endSent))) {
       flush();
     }
     bucket.push(w);
@@ -118,11 +211,11 @@ function groupLongCaptions(words: WordTiming[]): CaptionGroup[] {
   return groups;
 }
 
-const LongKineticCaptions: React.FC<{ words: WordTiming[] }> = ({ words }) => {
+const DocumentaryCaptions: React.FC<{ words: WordTiming[] }> = ({ words }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const nowMs = (frame / fps) * 1000;
-  const groups = useMemo(() => groupLongCaptions(words), [words]);
+  const groups = useMemo(() => groupDocCaptions(words), [words]);
   const active = groups.find((g) => nowMs >= g.startMs - 45 && nowMs <= g.endMs + 140);
   if (!active) return null;
 
@@ -143,13 +236,13 @@ const LongKineticCaptions: React.FC<{ words: WordTiming[] }> = ({ words }) => {
         position: 'absolute',
         left: 0,
         right: 0,
-        bottom: 34,
-        width: 1420,
+        bottom: 28,
+        width: 1520,
         margin: '0 auto',
         display: 'flex',
         justifyContent: 'center',
         alignItems: 'center',
-        gap: 20,
+        gap: 17,
         flexWrap: 'nowrap',
         textAlign: 'center',
         zIndex: 35,
@@ -163,16 +256,16 @@ const LongKineticCaptions: React.FC<{ words: WordTiming[] }> = ({ words }) => {
             key={`${w.startMs}-${idx}`}
             style={{
               fontFamily: FONT_DISPLAY,
-              fontSize: 60,
+              fontSize: w.text.length >= 24 ? 42 : 47,
               lineHeight: 1.0,
-              letterSpacing: 1.2,
+              letterSpacing: 1.1,
               color: isOn ? NEON_PINK : '#FFFFFF',
-              WebkitTextStroke: '7px #050811',
+              WebkitTextStroke: '6.5px #040710',
               paintOrder: 'stroke fill',
               textShadow: isOn
-                ? '0 0 24px rgba(255,46,126,0.72), 0 5px 14px rgba(0,0,0,0.95)'
+                ? '0 0 22px rgba(255,46,126,0.72), 0 5px 14px rgba(0,0,0,0.95)'
                 : '0 5px 14px rgba(0,0,0,0.95)',
-              transform: isOn ? 'scale(1.06)' : 'scale(1)',
+              transform: isOn ? 'scale(1.05)' : 'scale(1)',
               display: 'inline-block',
               whiteSpace: 'nowrap',
             }}
@@ -185,7 +278,7 @@ const LongKineticCaptions: React.FC<{ words: WordTiming[] }> = ({ words }) => {
   );
 };
 
-const LongTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
+const DocumentaryTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const tSec = frame / fps;
@@ -195,6 +288,7 @@ const LongTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
   if (!active) return null;
 
   const tone = TONE_PALETTES[active.tone];
+  const pillPalette = TONE_PALETTES[active.pillTone ?? active.tone] ?? tone;
   const cleanL1 = stripEmojis(active.line1).toUpperCase();
   const cleanL2 = stripEmojis(active.line2).toUpperCase();
   const cleanPill = active.pillText ? stripEmojis(active.pillText).toUpperCase() : '';
@@ -203,10 +297,10 @@ const LongTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
     <div
       style={{
         position: 'absolute',
-        top: 22,
+        top: 16,
         left: 0,
         right: 0,
-        width: 1020,
+        width: 1120,
         margin: '0 auto',
         display: 'flex',
         flexDirection: 'column',
@@ -218,14 +312,16 @@ const LongTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
     >
       <div
         style={{
-          fontFamily: FONT_DISPLAY,
-          fontSize: 34,
-          lineHeight: 1.02,
-          letterSpacing: 1.4,
+          fontFamily: FONT_CONDENSED,
+          fontStyle: 'italic',
+          fontWeight: 700,
+          fontSize: 21,
+          lineHeight: 1.04,
+          letterSpacing: 2.0,
           color: '#FFFFFF',
-          WebkitTextStroke: '5px #050811',
+          WebkitTextStroke: '4.5px #040710',
           paintOrder: 'stroke fill',
-          textShadow: '0 4px 12px rgba(0,0,0,0.9)',
+          textShadow: '0 4px 12px rgba(0,0,0,0.92)',
           whiteSpace: 'nowrap',
         }}
       >
@@ -234,55 +330,110 @@ const LongTopHeader: React.FC<{ headers: HeaderCue[] }> = ({ headers }) => {
       <div
         style={{
           fontFamily: FONT_DISPLAY,
-          fontSize: 46,
+          fontSize: cleanL2.length > 34 ? 31 : 36,
           lineHeight: 1.0,
-          letterSpacing: 1.2,
+          letterSpacing: 1.1,
           color: tone.line2,
-          WebkitTextStroke: '6px #050811',
+          WebkitTextStroke: '6px #040710',
           paintOrder: 'stroke fill',
-          textShadow: `0 0 22px ${tone.glow}, 0 6px 16px rgba(0,0,0,0.92)`,
+          textShadow: `0 0 22px ${tone.glow}, 0 5px 15px rgba(0,0,0,0.94)`,
           whiteSpace: 'nowrap',
           marginTop: 2,
         }}
       >
         {cleanL2}
       </div>
+      {/* EXPLICIT CENTERED CHAPTER PREREQUISITE PILL (Format v5.1 Locked Standard) */}
       {cleanPill ? (
         <div
           style={{
-            marginTop: 8,
-            backgroundColor: tone.pillBg,
-            border: `2px solid ${tone.pillBorder}`,
+            marginTop: 7,
+            padding: '4px 18px',
             borderRadius: 999,
-            padding: '5px 20px',
-            boxShadow: `0 0 20px ${tone.glow}, 0 6px 14px rgba(0,0,0,0.75)`,
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 8,
+            background: 'rgba(4, 8, 18, 0.84)',
+            border: `1.8px solid ${pillPalette.line2}`,
+            boxShadow: `0 0 18px ${pillPalette.glow}, 0 4px 12px rgba(0,0,0,0.88)`,
+            fontFamily: FONT_MONO,
+            fontSize: 16,
+            fontWeight: 800,
+            letterSpacing: 1.35,
+            color: pillPalette.line2,
+            textShadow: '0 2px 6px rgba(0,0,0,0.95)',
+            whiteSpace: 'nowrap',
           }}
         >
-          <span
-            style={{
-              width: 8,
-              height: 8,
-              borderRadius: '50%',
-              backgroundColor: tone.line2,
-              boxShadow: `0 0 10px ${tone.line2}`,
-            }}
-          />
-          <span
-            style={{
-              fontFamily: FONT_MONO,
-              fontSize: 16,
-              fontWeight: 800,
-              letterSpacing: 1.1,
-              color: '#FFFFFF',
-            }}
-          >
-            {cleanPill}
-          </span>
+          {cleanPill}
         </div>
       ) : null}
+    </div>
+  );
+};
+
+const ChapterIntroRibbon: React.FC<{ label: string; accent: string }> = ({ label, accent }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const HOLD_END = Math.round(2.65 * fps);
+  const FADE_END = Math.round(3.0 * fps);
+  if (frame < 4 || frame > FADE_END) return null;
+
+  const enter = spring({ frame: frame - 4, fps, config: { damping: 16, stiffness: 210 } });
+  const exitP = interpolate(frame, [HOLD_END, FADE_END], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const parts = stripEmojis(label).split('|').map((s) => s.trim());
+  const tag = (parts[0] || 'CHAPTER').toUpperCase();
+  const heading = (parts[1] || parts[0] || '').toUpperCase();
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 44,
+        bottom: 132,
+        transform: `translateX(${(1 - enter) * -120 - exitP * 90}px)`,
+        opacity: enter * (1 - exitP),
+        zIndex: 26,
+        pointerEvents: 'none',
+        display: 'flex',
+        alignItems: 'stretch',
+      }}
+    >
+      <div style={{ width: 6, backgroundColor: accent, boxShadow: `0 0 18px ${accent}`, borderRadius: 3 }} />
+      <div
+        style={{
+          marginLeft: 12,
+          padding: '10px 22px 10px 16px',
+          background: 'linear-gradient(90deg, rgba(4,7,15,0.86) 0%, rgba(4,7,15,0.52) 85%, rgba(4,7,15,0) 100%)',
+          borderRadius: '0 10px 10px 0',
+        }}
+      >
+        <div
+          style={{
+            fontFamily: FONT_CONDENSED,
+            fontStyle: 'italic',
+            fontWeight: 700,
+            fontSize: 19,
+            letterSpacing: 2.0,
+            color: accent,
+            textShadow: '0 2px 8px rgba(0,0,0,0.95)',
+          }}
+        >
+          {tag}
+        </div>
+        <div
+          style={{
+            fontFamily: FONT_DISPLAY,
+            fontSize: 31,
+            lineHeight: 1.04,
+            letterSpacing: 1.1,
+            color: '#FFFFFF',
+            WebkitTextStroke: '5px #040710',
+            paintOrder: 'stroke fill',
+            textShadow: '0 4px 14px rgba(0,0,0,0.95)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {heading}
+        </div>
+      </div>
     </div>
   );
 };
@@ -295,8 +446,10 @@ const LongGameplayScene: React.FC<{
   const frame = useCurrentFrame();
   const phoneSpec = normalizePhoneSpec(beat.phoneCard);
 
-  const postItDelay = Math.round((beat.postIt?.delaySec ?? 0.6) * fps);
-  const phoneDelay = Math.round((phoneSpec?.delaySec ?? 0.5) * fps);
+  const postItDelay = Math.round((beat.postIt?.delaySec ?? 0.9) * fps);
+  const postItHold = Math.min(Math.round(5.8 * fps), Math.max(90, durationInFrames - postItDelay - 30));
+  const phoneDelay = Math.round((phoneSpec?.delaySec ?? 0.8) * fps);
+  const phoneHold = Math.min(Math.round(5.6 * fps), Math.max(90, durationInFrames - phoneDelay - 30));
 
   let resolvedCircle: {
     screenX: number;
@@ -312,18 +465,19 @@ const LongGameplayScene: React.FC<{
 
   if (beat.clueCircle) {
     const c = beat.clueCircle;
-    const delayFrames = Math.round((c.delaySec ?? 0.4) * fps);
+    const clampedHoldSec = clamp(c.holdSec ?? 1.55, 1.3, 1.8);
+    const delayFrames = Math.round((c.delaySec ?? 0.6) * fps);
     const holdFrames = Math.min(
-      Math.round((c.holdSec ?? 1.6) * fps),
-      Math.max(24, durationInFrames - delayFrames - 14)
+      Math.round(clampedHoldSec * fps),
+      Math.max(24, durationInFrames - delayFrames - 18)
     );
     resolvedCircle = {
-      screenX: clamp(c.cx * W, 180, W - 180),
-      screenY: clamp(c.cy * H, 180, H - 220),
-      endScreenX: clamp((c.endCx ?? c.cx) * W, 180, W - 180),
-      endScreenY: clamp((c.endCy ?? c.cy) * H, 180, H - 220),
-      radiusX: clamp((c.rx ?? c.r) * H, 48, 220),
-      radiusY: clamp((c.ry ?? c.r * 0.88) * H, 42, 190),
+      screenX: clamp(c.cx * W, 200, W - 200),
+      screenY: clamp(c.cy * H, 195, H - 220),
+      endScreenX: clamp((c.endCx ?? c.cx) * W, 200, W - 200),
+      endScreenY: clamp((c.endCy ?? c.cy) * H, 195, H - 220),
+      radiusX: clamp((c.rx ?? c.r) * H, 52, 210),
+      radiusY: clamp((c.ry ?? c.r * 0.88) * H, 46, 185),
       label: c.label,
       delayFrames,
       holdFrames,
@@ -336,99 +490,74 @@ const LongGameplayScene: React.FC<{
         <OffthreadVideo
           src={staticFile(beat.videoSrc)}
           muted
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: W,
-            height: H,
-            objectFit: 'cover',
-          }}
+          style={{ position: 'absolute', inset: 0, width: W, height: H, objectFit: 'cover' }}
         />
       ) : null}
 
-      {/* Hand-Drawn Auto-Dismissing ClueCircle */}
-      {resolvedCircle ? (
-        <ClueCircle
-          screenX={resolvedCircle.screenX}
-          screenY={resolvedCircle.screenY}
-          endScreenX={resolvedCircle.endScreenX}
-          endScreenY={resolvedCircle.endScreenY}
-          radiusX={resolvedCircle.radiusX}
-          radiusY={resolvedCircle.radiusY}
-          label={resolvedCircle.label}
-          delayFrames={resolvedCircle.delayFrames}
-          holdFrames={resolvedCircle.holdFrames}
-        />
-      ) : null}
+      {/* Chapter Intro Lower-Left Ribbon (Auto-Dismisses @ 2.7s) */}
+      {beat.chapterLabel ? <ChapterIntroRibbon label={beat.chapterLabel} accent={beat.wipeAccent || NEON_CYAN} /> : null}
 
-      {/* Widescreen Post-it Note */}
-      {beat.postIt && frame >= postItDelay ? (() => {
-        const pop = spring({
-          frame: frame - postItDelay,
-          fps,
-          config: { damping: 12, stiffness: 190, mass: 0.65 },
-        });
-        const isRight = beat.postIt.side === 'right' as unknown;
+      {/* Hand-Drawn 16:9 Auto-Dismissing ClueCircle (Strict 1.3s-1.8s Window) */}
+      {resolvedCircle ? <LongClueCircle16x9 {...resolvedCircle} /> : null}
+
+      {/* Auto-Dismissing Tactical Safe/Code Dossier Card (5.8s) */}
+      {beat.postIt && frame >= postItDelay && frame <= postItDelay + postItHold + 18 ? (() => {
+        const lf = frame - postItDelay;
+        const pop = spring({ frame: lf, fps, config: { damping: 16, stiffness: 200 } });
+        const exitP = interpolate(lf, [postItHold, postItHold + 18], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+        const isRight = beat.postIt.side === 'right';
+        const slideDir = isRight ? 1 : -1;
+        const accent = beat.wipeAccent || '#FFD60A';
         return (
           <div
             style={{
               position: 'absolute',
-              top: 215,
+              top: 170,
               ...(isRight ? { right: 44 } : { left: 44 }),
-              width: 300,
-              transform: `scale(${pop}) rotate(${beat.postIt.rotateDeg ?? -3.5}deg)`,
-              zIndex: 18,
+              width: 410,
+              transform: `translateX(${((1 - pop) * 70 + exitP * 70) * slideDir}px)`,
+              opacity: pop * (1 - exitP),
+              zIndex: 20,
               pointerEvents: 'none',
             }}
           >
             <div
               style={{
-                background: `linear-gradient(165deg, #FEF08A 0%, ${POSTIT_YELLOW} 60%, #FACC15 100%)`,
-                border: '3px solid #0F172A',
-                borderRadius: '6px 6px 16px 6px',
-                padding: '16px 18px',
-                boxShadow: '8px 12px 0 rgba(8,12,22,0.88)',
-                color: '#0B0F19',
+                background: 'linear-gradient(155deg, rgba(8,14,26,0.90) 0%, rgba(4,8,16,0.84) 100%)',
+                borderLeft: `4px solid ${accent}`,
+                borderRadius: '4px 12px 12px 4px',
+                padding: '15px 18px',
+                boxShadow: '0 14px 32px rgba(0,0,0,0.72)',
               }}
             >
               <div
                 style={{
-                  fontFamily: FONT_DISPLAY,
-                  fontSize: 28,
-                  lineHeight: 1.05,
-                  borderBottom: '3px solid #0B0F19',
-                  paddingBottom: 6,
-                  marginBottom: 8,
+                  fontFamily: FONT_CONDENSED,
+                  fontStyle: 'italic',
+                  fontWeight: 700,
+                  fontSize: 16,
+                  letterSpacing: 1.6,
+                  color: accent,
+                  marginBottom: 4,
                 }}
               >
-                {stripEmojis(beat.postIt.heading).toUpperCase()}
+                {`// ${stripEmojis(beat.postIt.heading).toUpperCase()}`}
               </div>
               {beat.postIt.lines.map((ln, idx) => (
                 <div
                   key={idx}
                   style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 8,
-                    marginBottom: 5,
-                    fontFamily: FONT_CONDENSED,
-                    fontSize: 23,
+                    fontFamily: idx === 0 ? FONT_DISPLAY : FONT_CONDENSED,
+                    fontStyle: idx === 0 ? 'normal' : 'italic',
+                    fontSize: idx === 0 ? 22 : 20,
                     fontWeight: 700,
+                    lineHeight: 1.18,
+                    color: idx === 0 ? '#FFFFFF' : '#CBD5E1',
+                    marginTop: idx === 0 ? 2 : 5,
+                    letterSpacing: 0.6,
                   }}
                 >
-                  <span
-                    style={{
-                      fontFamily: FONT_MONO,
-                      fontSize: 16,
-                      backgroundColor: '#0B0F19',
-                      color: POSTIT_YELLOW,
-                      borderRadius: 5,
-                      padding: '1px 6px',
-                    }}
-                  >
-                    {idx + 1}
-                  </span>
-                  <span>{stripEmojis(ln).toUpperCase()}</span>
+                  {stripEmojis(ln).toUpperCase()}
                 </div>
               ))}
             </div>
@@ -436,41 +565,40 @@ const LongGameplayScene: React.FC<{
         );
       })() : null}
 
-      {/* Widescreen In-Game Phone Card */}
-      {phoneSpec && frame >= phoneDelay ? (() => {
-        const pop = spring({
-          frame: frame - phoneDelay,
-          fps,
-          config: { damping: 14, stiffness: 185 },
-        });
+      {/* Auto-Dismissing Case Intel Card (5.6s) */}
+      {phoneSpec && frame >= phoneDelay && frame <= phoneDelay + phoneHold + 18 ? (() => {
+        const lf = frame - phoneDelay;
+        const pop = spring({ frame: lf, fps, config: { damping: 16, stiffness: 200 } });
+        const exitP = interpolate(lf, [phoneHold, phoneHold + 18], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
         return (
           <div
             style={{
               position: 'absolute',
               left: 44,
-              top: 455,
-              width: 330,
-              transform: `translateX(${(1 - pop) * -360}px) rotate(3deg)`,
-              zIndex: 18,
+              top: 170,
+              width: 390,
+              transform: `translateX(${(1 - pop) * -80 - exitP * 80}px)`,
+              opacity: pop * (1 - exitP),
+              zIndex: 20,
               pointerEvents: 'none',
             }}
           >
             <div
               style={{
-                background: 'linear-gradient(160deg, #1E293B 0%, #090D16 100%)',
-                borderRadius: 24,
+                background: 'linear-gradient(155deg, rgba(10,16,30,0.90) 0%, rgba(5,9,18,0.85) 100%)',
+                borderLeft: `4px solid ${phoneSpec.accentColor}`,
+                borderRadius: '4px 12px 12px 4px',
                 padding: '14px 18px',
-                border: `2px solid ${phoneSpec.accentColor}`,
-                boxShadow: `0 18px 36px rgba(0,0,0,0.78), 0 0 24px ${phoneSpec.accentColor}44`,
+                boxShadow: `0 14px 32px rgba(0,0,0,0.75), 0 0 18px ${phoneSpec.accentColor}28`,
               }}
             >
-              <div style={{ fontFamily: FONT_MONO, fontSize: 14, fontWeight: 800, color: phoneSpec.accentColor, marginBottom: 4 }}>
+              <div style={{ fontFamily: FONT_MONO, fontSize: 13.5, fontWeight: 800, color: phoneSpec.accentColor, letterSpacing: 1.2, marginBottom: 4 }}>
                 {stripEmojis(phoneSpec.appTitle).toUpperCase()}
               </div>
-              <div style={{ fontFamily: FONT_DISPLAY, fontSize: 30, color: '#FFFFFF', lineHeight: 1.04 }}>
+              <div style={{ fontFamily: FONT_DISPLAY, fontSize: 26, color: '#FFFFFF', lineHeight: 1.05 }}>
                 {stripEmojis(phoneSpec.pinTitle).toUpperCase()}
               </div>
-              <div style={{ fontFamily: FONT_CONDENSED, fontSize: 22, color: '#CBD5E1', marginTop: 4 }}>
+              <div style={{ fontFamily: FONT_CONDENSED, fontStyle: 'italic', fontWeight: 700, fontSize: 19, color: '#CBD5E1', marginTop: 4 }}>
                 {stripEmojis(`${phoneSpec.regionLabel} • ${phoneSpec.coordsLabel}`).toUpperCase()}
               </div>
             </div>
@@ -503,6 +631,7 @@ const Long3DMapScene: React.FC<{
 
   const hudSpring = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 14, stiffness: 190 } });
   const cleanPill = stripEmojis(beat.mapLabelPill ?? 'LIVE 16K 3D MAP • VICECITYKEY.COM').toUpperCase();
+  const finaleDomain = stripEmojis(beat.finaleCtaCard?.domain ?? 'VICECITYKEY.COM/EN/MISSABLES').toUpperCase();
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#07111F', overflow: 'hidden' }}>
@@ -514,43 +643,49 @@ const Long3DMapScene: React.FC<{
         />
       ) : null}
 
-      {/* Cyberpunk Holographic Neon Target Reticle (Transparent Center) */}
+      {/* Compact Holographic Neon Target Reticle (Transparent Center — ZERO Black/White Dot!) */}
       {!isFinale && activePin && onScreen && pt ? (
         <svg width={W} height={H} style={{ position: 'absolute', inset: 0, pointerEvents: 'none', zIndex: 15 }}>
           <defs>
             <linearGradient id={`lf-beam-${beat.id}`} x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0%" stopColor={pinColor} stopOpacity="0.92" />
-              <stop offset="50%" stopColor={pinColor} stopOpacity="0.40" />
+              <stop offset="0%" stopColor={pinColor} stopOpacity="0.90" />
+              <stop offset="50%" stopColor={pinColor} stopOpacity="0.35" />
               <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
             </linearGradient>
           </defs>
           {(() => {
             const px = pt[0];
             const py = pt[1];
-            const beamH = 128;
+            const beamH = 112;
             const lbl = stripEmojis(activePin.label).toUpperCase();
-            const halfW = Math.min(280, Math.max(120, lbl.length * 9 + 26));
+            const halfW = Math.min(265, Math.max(120, lbl.length * 8.5 + 24));
             const lblOffX = clamp(px, 60 + halfW, W - 60 - halfW) - px;
-            const lblY = Math.max(170 - py, -(beamH + 26));
+            const lblY = Math.max(185 - py, -(beamH + 22));
             return (
               <g transform={`translate(${px.toFixed(1)}, ${py.toFixed(1)})`}>
-                <rect x={-10} y={-beamH} width={20} height={beamH} rx={10} fill={`url(#lf-beam-${beat.id})`} opacity={0.35 * breathe} />
+                <rect x={-8} y={-beamH} width={16} height={beamH} rx={8} fill={`url(#lf-beam-${beat.id})`} opacity={0.34 * breathe} />
                 <line x1={0} y1={0} x2={0} y2={-beamH * 0.84} stroke="#FFFFFF" strokeWidth={2} opacity={0.85 * breathe} />
-                <circle r={20 + ringPulse * 54} fill="none" stroke={pinColor} strokeWidth={3} opacity={(1 - ringPulse) * 0.85} />
+                <circle r={18 + ringPulse * 46} fill="none" stroke={pinColor} strokeWidth={2.6} opacity={(1 - ringPulse) * 0.82} />
                 <g transform={`rotate(${outerRot.toFixed(1)})`}>
-                  <circle r={38} fill="none" stroke={pinColor} strokeWidth={3.2} strokeDasharray="30 16 12 16" strokeLinecap="round" />
+                  <circle r={32} fill="none" stroke={pinColor} strokeWidth={2.8} strokeDasharray="24 14 10 14" strokeLinecap="round" />
                 </g>
                 <g transform={`rotate(${innerRot.toFixed(1)})`}>
-                  <circle r={19} fill="none" stroke={secColor} strokeWidth={2.8} strokeDasharray="16 8" />
+                  <circle r={16} fill="none" stroke={secColor} strokeWidth={2.4} strokeDasharray="14 7" />
                 </g>
-                {[[-50, 0, -24, 0], [24, 0, 50, 0], [0, -50, 0, -24], [0, 24, 0, 50]].map(([x1, y1, x2, y2], idx) => (
-                  <line key={idx} x1={x1} y1={y1} x2={x2} y2={y2} stroke={pinColor} strokeWidth={4.5} strokeLinecap="round" />
+                {[[-42, 0, -20, 0], [20, 0, 42, 0], [0, -42, 0, -20], [0, 20, 0, 42]].map(([x1, y1, x2, y2], idx) => (
+                  <line key={idx} x1={x1} y1={y1} x2={x2} y2={y2} stroke={pinColor} strokeWidth={3.8} strokeLinecap="round" />
                 ))}
-                <circle r={3.5} fill={pinColor} />
-                <circle r={1.6} fill="#FFFFFF" />
                 <g transform={`translate(${lblOffX.toFixed(1)}, ${lblY.toFixed(1)})`}>
-                  <rect x={-halfW} y={-22} width={halfW * 2} height={40} rx={20} fill="rgba(7,11,24,0.88)" stroke={pinColor} strokeWidth={2.2} />
-                  <text x={0} y={6} textAnchor="middle" fill="#FFFFFF" style={{ fontFamily: FONT_DISPLAY, fontSize: 24, letterSpacing: 1.3 }}>
+                  <text
+                    x={0}
+                    y={6}
+                    textAnchor="middle"
+                    fill="#FFFFFF"
+                    stroke="#040710"
+                    strokeWidth={7}
+                    paintOrder="stroke fill"
+                    style={{ fontFamily: FONT_DISPLAY, fontSize: 25, letterSpacing: 1.2 }}
+                  >
                     {lbl}
                   </text>
                 </g>
@@ -560,14 +695,14 @@ const Long3DMapScene: React.FC<{
         </svg>
       ) : null}
 
-      {/* Lower Centered 16K 3D Map Pill */}
+      {/* Frameless Map Promo Callout OR Dead-Center High-Impact Finale CTA */}
       {!isFinale ? (
         <div
           style={{
             position: 'absolute',
             left: 0,
             right: 0,
-            bottom: 138,
+            bottom: 112,
             display: 'flex',
             justifyContent: 'center',
             zIndex: 20,
@@ -576,19 +711,19 @@ const Long3DMapScene: React.FC<{
         >
           <div
             style={{
-              backgroundColor: 'rgba(6,12,24,0.92)',
-              border: `2px solid ${pinColor}`,
-              borderRadius: 999,
-              padding: '7px 26px',
-              boxShadow: `0 0 24px ${pinColor}66`,
-              fontFamily: FONT_MONO,
-              fontSize: 18,
-              fontWeight: 800,
-              letterSpacing: 1.2,
-              color: '#FFFFFF',
+              fontFamily: FONT_CONDENSED,
+              fontStyle: 'italic',
+              fontWeight: 700,
+              fontSize: 24,
+              letterSpacing: 1.8,
+              color: NEON_CYAN,
+              WebkitTextStroke: '5.5px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: `0 0 20px rgba(56,239,255,0.55), 0 4px 12px rgba(0,0,0,0.95)`,
+              whiteSpace: 'nowrap',
             }}
           >
-            {cleanPill}
+            {`// ${cleanPill} //`}
           </div>
         </div>
       ) : (
@@ -597,50 +732,66 @@ const Long3DMapScene: React.FC<{
             position: 'absolute',
             left: 0,
             right: 0,
-            top: 320,
-            width: 880,
+            top: 345,
+            width: 1320,
             margin: '0 auto',
-            transform: `scale(${0.92 + 0.08 * hudSpring})`,
+            transform: `scale(${(0.92 + 0.08 * hudSpring).toFixed(4)})`,
             opacity: hudSpring,
             zIndex: 24,
             pointerEvents: 'none',
             display: 'flex',
             flexDirection: 'column',
-            gap: 18,
+            alignItems: 'center',
+            textAlign: 'center',
+            gap: 12,
           }}
         >
           <div
             style={{
-              background: 'linear-gradient(180deg, rgba(7,16,22,0.94) 0%, rgba(5,11,18,0.96) 100%)',
-              border: `2.5px solid ${NEON_EMERALD}`,
-              borderRadius: 22,
-              padding: '22px 30px',
-              boxShadow: `0 0 38px rgba(16,185,129,0.58), 0 18px 36px rgba(0,0,0,0.82)`,
-              textAlign: 'center',
+              fontFamily: FONT_DISPLAY,
+              fontSize: 62,
+              lineHeight: 1.0,
+              letterSpacing: 2.0,
+              WebkitTextStroke: '10px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: `0 0 28px rgba(255,46,126,0.72), 0 8px 22px rgba(0,0,0,0.96)`,
+              whiteSpace: 'nowrap',
             }}
           >
-            <div style={{ fontFamily: FONT_DISPLAY, fontSize: 58, color: '#FFFFFF', letterSpacing: 2 }}>
-              {stripEmojis(beat.finaleCtaCard?.headline ?? 'SUBSCRIBE • SAVE & SHARE').toUpperCase()}
-            </div>
-            <div style={{ fontFamily: FONT_CONDENSED, fontSize: 32, color: NEON_EMERALD, marginTop: 4 }}>
-              {stripEmojis(beat.finaleCtaCard?.subline ?? 'LIVE 16K 3D MAP • 100% TRACKER & ALL PINS').toUpperCase()}
-            </div>
-            <div
-              style={{
-                marginTop: 14,
-                display: 'inline-block',
-                padding: '8px 28px',
-                borderRadius: 999,
-                backgroundColor: NEON_CYAN,
-                color: '#070B14',
-                fontFamily: FONT_MONO,
-                fontSize: 22,
-                fontWeight: 800,
-                letterSpacing: 1.4,
-              }}
-            >
-              {stripEmojis(beat.finaleCtaCard?.domain ?? 'VICECITYKEY.COM').toUpperCase()}
-            </div>
+            <span style={{ color: NEON_PINK }}>SUBSCRIBE</span>
+            <span style={{ color: '#FFFFFF' }}>  •  </span>
+            <span style={{ color: '#FFD60A' }}>SAVE & SHARE</span>
+          </div>
+          <div
+            style={{
+              fontFamily: FONT_DISPLAY,
+              fontSize: finaleDomain.length > 20 ? 54 : 72,
+              lineHeight: 1.0,
+              letterSpacing: 2.0,
+              color: NEON_CYAN,
+              WebkitTextStroke: '10px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: '0 0 32px rgba(56,239,255,0.78), 0 8px 22px rgba(0,0,0,0.96)',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {finaleDomain}
+          </div>
+          <div
+            style={{
+              fontFamily: FONT_CONDENSED,
+              fontStyle: 'italic',
+              fontWeight: 700,
+              fontSize: 29,
+              letterSpacing: 1.6,
+              color: NEON_EMERALD,
+              WebkitTextStroke: '6.5px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: '0 5px 16px rgba(0,0,0,0.96)',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {stripEmojis(beat.finaleCtaCard?.subline ?? 'LIVE 16K 3D MAP • ALL HEIST CODES & 100% CHECKLIST').toUpperCase()}
           </div>
         </div>
       )}
@@ -650,16 +801,13 @@ const Long3DMapScene: React.FC<{
 
 export const FormatV5Long16x9: React.FC<FormatV4Props> = (props) => {
   ensureV4FontsLoaded();
-  const frame = useCurrentFrame();
   const { fps, durationInFrames: compFrames } = useVideoConfig();
-
-  const livePulse = 0.72 + 0.28 * Math.sin(frame / 10);
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#050811', overflow: 'hidden' }}>
       {props.audioSrc ? <Audio src={staticFile(props.audioSrc)} /> : null}
 
-      {/* Timestamp-Locked 1920x1080 60 FPS Scene Stack */}
+      {/* Timestamp-Locked 1920x1080 60 FPS Format v5.1 Scene Stack */}
       {props.scenes.map((scene, idx) => {
         const startFrame = Math.max(0, Math.round(scene.startSec * fps));
         const nextScene = props.scenes[idx + 1];
@@ -690,8 +838,8 @@ export const FormatV5Long16x9: React.FC<FormatV4Props> = (props) => {
           top: 0,
           left: 0,
           right: 0,
-          height: 170,
-          background: 'linear-gradient(180deg, rgba(4,7,15,0.86) 0%, rgba(4,7,15,0.45) 55%, rgba(4,7,15,0) 100%)',
+          height: 175,
+          background: 'linear-gradient(180deg, rgba(4,7,15,0.86) 0%, rgba(4,7,15,0.44) 58%, rgba(4,7,15,0) 100%)',
           pointerEvents: 'none',
           zIndex: 12,
         }}
@@ -702,92 +850,94 @@ export const FormatV5Long16x9: React.FC<FormatV4Props> = (props) => {
           bottom: 0,
           left: 0,
           right: 0,
-          height: 220,
-          background: 'linear-gradient(0deg, rgba(4,7,15,0.90) 0%, rgba(4,7,15,0.52) 55%, rgba(4,7,15,0) 100%)',
+          height: 195,
+          background: 'linear-gradient(0deg, rgba(4,7,15,0.88) 0%, rgba(4,7,15,0.48) 55%, rgba(4,7,15,0) 100%)',
           pointerEvents: 'none',
           zIndex: 12,
         }}
       />
 
-      {/* Persistent Top-Left ViceCityKey Badge + VICECITYKEY.COM Sub-Badge */}
+      {/* LOCKED BRAND MARK: Pure #000000 Black Circle Behind Key Icon + VICECITYKEY / VICECITYKEY.COM (100% of Frames) */}
       <div
         style={{
           position: 'absolute',
-          top: 24,
+          top: 22,
           left: 34,
           display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'flex-start',
-          gap: 5,
+          alignItems: 'center',
+          gap: 12,
           zIndex: 34,
           pointerEvents: 'none',
         }}
       >
         <div
           style={{
-            height: 54,
-            padding: '0 16px 0 10px',
-            borderRadius: 15,
-            background: 'linear-gradient(135deg, rgba(11,18,35,0.90) 0%, rgba(6,10,20,0.84) 100%)',
-            border: '1.5px solid rgba(255,255,255,0.34)',
+            width: 56,
+            height: 56,
+            borderRadius: '50%',
+            backgroundColor: '#000000',
+            border: '1.5px solid rgba(36, 46, 66, 0.85)',
+            boxShadow: '0 6px 18px rgba(0, 0, 0, 0.82)',
             display: 'flex',
             alignItems: 'center',
-            gap: 10,
+            justifyContent: 'center',
+            flexShrink: 0,
           }}
         >
-          <Img src={staticFile(props.logoSrc)} style={{ width: 36, height: 36, objectFit: 'contain' }} />
-          <div>
-            <div style={{ fontFamily: FONT_DISPLAY, fontSize: 25, lineHeight: 0.96, letterSpacing: 1.0 }}>
-              <span style={{ color: '#FFFFFF' }}>VICE</span>
-              <span style={{ color: NEON_CYAN }}>CITY</span>
-              <span style={{ color: NEON_PINK }}>KEY</span>
-            </div>
-            <div style={{ fontFamily: FONT_MONO, fontSize: 10.5, fontWeight: 800, color: '#E2E8F0' }}>
-              16K 3D GTA 6 MAP
-            </div>
-          </div>
+          <Img src={staticFile(props.logoSrc)} style={{ width: 38, height: 38, objectFit: 'contain' }} />
         </div>
-        <div
-          style={{
-            height: 30,
-            padding: '0 14px 0 10px',
-            borderRadius: 9,
-            backgroundColor: 'rgba(6,12,24,0.92)',
-            border: `1.5px solid ${NEON_CYAN}`,
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 7,
-          }}
-        >
-          <span
+        <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+          <div
             style={{
-              width: 7,
-              height: 7,
-              borderRadius: '50%',
-              backgroundColor: NEON_PINK,
-              opacity: livePulse,
+              fontFamily: FONT_BRAND,
+              fontSize: 27,
+              lineHeight: 0.98,
+              letterSpacing: 1.1,
+              WebkitTextStroke: '5px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: '0 4px 12px rgba(0,0,0,0.95)',
+              display: 'flex',
+              alignItems: 'center',
             }}
-          />
-          <span style={{ fontFamily: FONT_MONO, fontSize: 13.5, fontWeight: 800, letterSpacing: 1.2, color: NEON_CYAN }}>
+          >
+            <span style={{ color: '#FFFFFF' }}>VICE</span>
+            <span style={{ color: NEON_CYAN }}>CITY</span>
+            <span style={{ color: NEON_PINK }}>KEY</span>
+          </div>
+          <div
+            style={{
+              fontFamily: FONT_CONDENSED,
+              fontStyle: 'italic',
+              fontWeight: 700,
+              fontSize: 16,
+              lineHeight: 1.04,
+              letterSpacing: 1.5,
+              color: NEON_CYAN,
+              marginTop: 2,
+              WebkitTextStroke: '4px #040710',
+              paintOrder: 'stroke fill',
+              textShadow: '0 0 12px rgba(56,239,255,0.45), 0 3px 8px rgba(0,0,0,0.95)',
+            }}
+          >
             {(props.websiteDomain || 'VICECITYKEY.COM').toUpperCase()}
-          </span>
+          </div>
         </div>
       </div>
 
-      {/* Subtle Ultra-Transparent Center Watermark (0.14 opacity across 100% of frames) */}
+      {/* Subtle Ultra-Transparent Center Watermark (27px, 0.14em tracking, x:50%, y:51%, 0.14 opacity — 100% of Frames) */}
       <div
         style={{
           position: 'absolute',
           left: '50%',
-          top: '50%',
+          top: '51%',
           transform: 'translate(-50%, -50%)',
-          fontFamily: FONT_MONO,
-          fontSize: 26,
-          fontWeight: 800,
+          fontFamily: FONT_CONDENSED,
+          fontSize: 27,
+          fontWeight: 700,
           letterSpacing: '0.14em',
           color: '#FFFFFF',
           opacity: 0.14,
-          textShadow: '0 2px 10px rgba(0,0,0,0.45)',
+          textShadow: '0 2px 8px rgba(0,0,0,0.45)',
           zIndex: 33,
           pointerEvents: 'none',
           whiteSpace: 'nowrap',
@@ -796,11 +946,11 @@ export const FormatV5Long16x9: React.FC<FormatV4Props> = (props) => {
         {(props.websiteDomain || 'vicecitykey.com').toLowerCase()}
       </div>
 
-      {/* Top-Center 2-Line Semantic Chapter Header */}
-      <LongTopHeader headers={props.headers} />
+      {/* Centered 2-Line Semantic Header + Explicit Chapter Prerequisite Pill */}
+      <DocumentaryTopHeader headers={props.headers} />
 
-      {/* Bottom Borderless Kinetic Captions */}
-      <LongKineticCaptions words={props.words} />
+      {/* Borderless 1-Line Captions */}
+      <DocumentaryCaptions words={props.words} />
     </AbsoluteFill>
   );
 };

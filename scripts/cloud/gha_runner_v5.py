@@ -67,6 +67,10 @@ def ensure_fonts_and_brand() -> None:
         ("Anton", "Anton-Regular.woff2"),
         ("Bebas+Neue", "BebasNeue-Regular.woff2"),
         ("JetBrains+Mono:wght@800", "JetBrainsMono-ExtraBold.woff2"),
+        ("Russo+One", "RussoOne-Regular.woff2"),
+        ("Chakra+Petch:ital,wght@1,700", "ChakraPetch-BoldItalic.woff2"),
+        ("Black+Ops+One", "BlackOpsOne-Regular.woff2"),
+        ("Teko:wght@700", "Teko-Bold.woff2"),
     ]
     for query, fname in needed:
         dst = fonts_dir / fname
@@ -164,13 +168,7 @@ def prepare_orus_vo_wav(job_id: str, out_vo_wav: pathlib.Path) -> tuple[float, f
 
     trimmed = apply_cosine_edge_fade(raw[first:last], sr=sr, fade_ms=16.0)
     lead_in = 0.14
-    speech_dur_s = len(trimmed) / float(sr)
-    if speech_dur_s < 18.75:
-        tail_out = min(1.55, max(0.36, 19.25 - lead_in - speech_dur_s))
-    elif speech_dur_s > 22.90:
-        tail_out = max(0.18, min(0.36, 23.38 - lead_in - speech_dur_s))
-    else:
-        tail_out = 0.36
+    tail_out = 0.36
     vo_samples = ([0] * int(lead_in * sr)) + trimmed + ([0] * int(tail_out * sr))
     vo_end_sec = lead_in + (len(trimmed) / sr)
     total_dur_sec = round(len(vo_samples) / sr, 3)
